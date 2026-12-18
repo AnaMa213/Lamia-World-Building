@@ -1,0 +1,1750 @@
+{
+  "settingsVersion": "1.14.0",
+  "highlightColor": "#ffd700",
+  "sidebarPosition": "right",
+  "highlights": {
+    "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 1.md": [],
+    "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 2.md": [],
+    "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 3.md": [],
+    "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md": [
+      {
+        "id": "5f66rrntz",
+        "text": " P1 — CONJUGAISON : \"regarde\" → \"regarda\" (passé simple — présent de l'indicatif dans un récit au passé). ",
+        "tags": [],
+        "line": 56,
+        "startOffset": 5785,
+        "endOffset": 5895,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — CONJUGAISON : \"regarde\" → \"regarda\" (passé simple — présent de l'indicatif dans un récit au passé). "
+        ],
+        "createdAt": 1788210124793,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "nicrfyz5p",
+        "text": " Le prêrte doit expliquer que la presence de l'Ichor doit faire réagir ce qu'il reste dans le corps de Sael. Un de ses créatures est proche ",
+        "tags": [],
+        "line": 57,
+        "startOffset": 6024,
+        "endOffset": 6168,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " Le prêrte doit expliquer que la presence de l'Ichor doit faire réagir ce qu'il reste dans le corps de Sael. Un de ses créatures est proche "
+        ],
+        "createdAt": 1788162951154,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "tv1m43z6p",
+        "text": " P1 — LACUNE THAELIAN (LEVIER 1) : C'est l'unique endroit du chapitre où le lecteur perd une causalité que le texte lui demande de suivre. \"Eryan comprit sans vouloir comprendre\" (plus bas) présuppose que le lien entre la réaction de Sael et la proximité de la créature est déjà établi — il ne l'est pas. Le mécanisme (l'Ichor dans le corps de Sael réagit à la présence d'une entité Démon qui l'a inoculé) n'a pas été posé dans les chapitres précédents (la conversation Ichor du Ch.1 est encore signalée comme non écrite). Une seule réplique sobre de Thaelian suffit. Elle peut également nommer implicitement la nature de la créature (un Démon), ce qui connecte directement au P1 Levier 3 ci-dessous et rend la reconnaissance d'Eryan dans la scène de fuite cohérente. ",
+        "tags": [],
+        "line": 58,
+        "startOffset": 6169,
+        "endOffset": 6941,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — LACUNE THAELIAN (LEVIER 1) : C'est l'unique endroit du chapitre où le lecteur perd une causalité que le texte lui demande de suivre. \"Eryan comprit sans vouloir comprendre\" (plus bas) présuppose que le lien entre la réaction de Sael et la proximité de la créature est déjà établi — il ne l'est pas. Le mécanisme (l'Ichor dans le corps de Sael réagit à la présence d'une entité Démon qui l'a inoculé) n'a pas été posé dans les chapitres précédents (la conversation Ichor du Ch.1 est encore signalée comme non écrite). Une seule réplique sobre de Thaelian suffit. Elle peut également nommer implicitement la nature de la créature (un Démon), ce qui connecte directement au P1 Levier 3 ci-dessous et rend la reconnaissance d'Eryan dans la scène de fuite cohérente. "
+        ],
+        "createdAt": 1788210125177,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "42cjb2iin",
+        "text": " P2 — PONCTUATION : point → virgule avant le guillemet fermant quand une incise suit (\"murmura-t-il\"). Forme correcte : « Reste avec eux, » murmura-t-il. ",
+        "tags": [],
+        "line": 69,
+        "startOffset": 8204,
+        "endOffset": 8362,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PONCTUATION : point → virgule avant le guillemet fermant quand une incise suit (\"murmura-t-il\"). Forme correcte : « Reste avec eux, » murmura-t-il. "
+        ],
+        "createdAt": 1788210125212,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "bct7hncgw",
+        "text": " P2 — ACCORD : \"vrai\" → \"vraie\" (\"sépulture\" est féminin). ",
+        "tags": [],
+        "line": 95,
+        "startOffset": 11679,
+        "endOffset": 11742,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — ACCORD : \"vrai\" → \"vraie\" (\"sépulture\" est féminin). "
+        ],
+        "createdAt": 1788210124687,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "fq81oy8pg",
+        "text": " P2 — ÉCONOMIE NARRATIVE : La double justification (émotionnelle : \"il serait dévasté\" + pratique : \"un luxe qu'ils ne pouvaient se permettre\") over-explique. Le lecteur comprend seul. Envisager de supprimer la raison émotionnelle et de ne garder que la raison pratique, ou de les fusionner en une seule ligne. ",
+        "tags": [],
+        "line": 95,
+        "startOffset": 11835,
+        "endOffset": 12150,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — ÉCONOMIE NARRATIVE : La double justification (émotionnelle : \"il serait dévasté\" + pratique : \"un luxe qu'ils ne pouvaient se permettre\") over-explique. Le lecteur comprend seul. Envisager de supprimer la raison émotionnelle et de ne garder que la raison pratique, ou de les fusionner en une seule ligne. "
+        ],
+        "createdAt": 1788210124843,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "x62gyxhcf",
+        "text": " P2 — PONCTUATION : double point final — le point à l'intérieur du guillemet suffit, supprimer le point après le guillemet fermant : « Continue de regarder devant toi. » ",
+        "tags": [],
+        "line": 105,
+        "startOffset": 12775,
+        "endOffset": 12949,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PONCTUATION : double point final — le point à l'intérieur du guillemet suffit, supprimer le point après le guillemet fermant : « Continue de regarder devant toi. » "
+        ],
+        "createdAt": 1788210124783,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "vk46yzytg",
+        "text": " P1 — RECONNAISSANCE MANQUANTE (LEVIER 3) : La créature est un Démon — espèce connue d'Eryan — mais le texte ne le signale nulle part. La description est rédigée comme une découverte, pas une reconnaissance. La fumée noire est le meilleur endroit pour ce signal (Option A) : si c'est un marqueur distinctif des Démons, Eryan reconnaît le signe avant même de voir la créature, ce qui expliquerait l'immédiateté du \"COUREZ !\" (il n'attend pas de la voir pour agir). Un seul battement instinctif suffit — pas d'analyse, pas de nom, juste un geste ou une demi-phrase interne qui dit : il sait. Ce point est directement relié au P1 Levier 1 : si Thaelian a déjà nommé les Démons dans la réplique manquante plus haut, la reconnaissance d'Eryan ici s'en trouve renforcée sans avoir besoin de répéter. ",
+        "tags": [],
+        "line": 109,
+        "startOffset": 13361,
+        "endOffset": 14159,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — RECONNAISSANCE MANQUANTE (LEVIER 3) : La créature est un Démon — espèce connue d'Eryan — mais le texte ne le signale nulle part. La description est rédigée comme une découverte, pas une reconnaissance. La fumée noire est le meilleur endroit pour ce signal (Option A) : si c'est un marqueur distinctif des Démons, Eryan reconnaît le signe avant même de voir la créature, ce qui expliquerait l'immédiateté du \"COUREZ !\" (il n'attend pas de la voir pour agir). Un seul battement instinctif suffit — pas d'analyse, pas de nom, juste un geste ou une demi-phrase interne qui dit : il sait. Ce point est directement relié au P1 Levier 1 : si Thaelian a déjà nommé les Démons dans la réplique manquante plus haut, la reconnaissance d'Eryan ici s'en trouve renforcée sans avoir besoin de répéter. "
+        ],
+        "createdAt": 1788210125369,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "asvq3eivn",
+        "text": " P2 — PONCTUATION : \"Vite\" devrait se terminer par un point d'exclamation avant le guillemet fermant : « Entre ! Vite ! » ",
+        "tags": [],
+        "line": 139,
+        "startOffset": 16024,
+        "endOffset": 16150,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PONCTUATION : \"Vite\" devrait se terminer par un point d'exclamation avant le guillemet fermant : « Entre ! Vite ! » "
+        ],
+        "createdAt": 1788210125032,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "pmgste5p5",
+        "text": " P2 — TYPO : \"murumura-il\" → \"murmura-t-il\" (faute d'orthographe + trait d'union euphonique obligatoire en inversion sujet-verbe). ",
+        "tags": [],
+        "line": 169,
+        "startOffset": 19362,
+        "endOffset": 19497,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — TYPO : \"murumura-il\" → \"murmura-t-il\" (faute d'orthographe + trait d'union euphonique obligatoire en inversion sujet-verbe). "
+        ],
+        "createdAt": 1788210125370,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "vx4hiyx0j",
+        "text": " P3 — AMBIGUÏTÉ PRONOMINALE : \"qu'Eryan l'avait pris pour lui\" — le pronom \"lui\" peut renvoyer à Thaelian (sens voulu : pris pour une part de sa nature propre) ou à Eryan lui-même. Ambiguïté légère, optionnelle à clarifier. ",
+        "tags": [],
+        "line": 185,
+        "startOffset": 20960,
+        "endOffset": 21188,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — AMBIGUÏTÉ PRONOMINALE : \"qu'Eryan l'avait pris pour lui\" — le pronom \"lui\" peut renvoyer à Thaelian (sens voulu : pris pour une part de sa nature propre) ou à Eryan lui-même. Ambiguïté légère, optionnelle à clarifier. "
+        ],
+        "createdAt": 1788210124968,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mn2s7oyaa",
+        "text": " P2 — TYPO : \"Il\" → \"il\" (minuscule — majuscule illégitime en milieu de phrase, après une virgule). ",
+        "tags": [],
+        "line": 185,
+        "startOffset": 21215,
+        "endOffset": 21319,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — TYPO : \"Il\" → \"il\" (minuscule — majuscule illégitime en milieu de phrase, après une virgule). "
+        ],
+        "createdAt": 1788210125223,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "6si6afxgc",
+        "text": " P2 — CONJUGAISON + ORTHOGRAPHE : \"se deplacer\" → \"se déplaçait\" (imparfait — infinitif impossible dans ce contexte) + accent manquant. ",
+        "tags": [],
+        "line": 197,
+        "startOffset": 22815,
+        "endOffset": 22955,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — CONJUGAISON + ORTHOGRAPHE : \"se deplacer\" → \"se déplaçait\" (imparfait — infinitif impossible dans ce contexte) + accent manquant. "
+        ],
+        "createdAt": 1788210124823,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "p3q7mse4s",
+        "text": " P2 — AMBIGUÏTÉ : \"Il y eut un cri — métallique, brisé\" — sans référent, peut être lu comme le cri de Thaelian (hors-personnage : il saute avec un sourire apaisé). Le cri est probablement celui de la créature (cohérent avec le \"cliquetis métallique\" établi plus tôt). \"Puis un double impact\" = les deux corps tombant (Thaelian + créature) ? Si oui, une légère reformulation suffit à lever l'ambiguïté. ",
+        "tags": [],
+        "line": 201,
+        "startOffset": 23223,
+        "endOffset": 23629,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — AMBIGUÏTÉ : \"Il y eut un cri — métallique, brisé\" — sans référent, peut être lu comme le cri de Thaelian (hors-personnage : il saute avec un sourire apaisé). Le cri est probablement celui de la créature (cohérent avec le \"cliquetis métallique\" établi plus tôt). \"Puis un double impact\" = les deux corps tombant (Thaelian + créature) ? Si oui, une légère reformulation suffit à lever l'ambiguïté. "
+        ],
+        "createdAt": 1788210125231,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mwdon7t7g",
+        "text": " P2 — MAJUSCULE MANQUANTE : \"deux\" → \"Deux\" (début de phrase). ",
+        "tags": [],
+        "line": 211,
+        "startOffset": 24981,
+        "endOffset": 25048,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — MAJUSCULE MANQUANTE : \"deux\" → \"Deux\" (début de phrase). "
+        ],
+        "createdAt": 1788210124989,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "cg9gw8voe",
+        "text": " P2 — TEMPS : \"l'avait rejoint et l'aida\" — mélange plus-que-parfait + passé simple pour deux actions séquentielles du même sujet. → \"La fillette le rejoignit et l'aida\". ",
+        "tags": [],
+        "line": 211,
+        "startOffset": 25117,
+        "endOffset": 25292,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — TEMPS : \"l'avait rejoint et l'aida\" — mélange plus-que-parfait + passé simple pour deux actions séquentielles du même sujet. → \"La fillette le rejoignit et l'aida\". "
+        ],
+        "createdAt": 1788210125125,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "4xzfxnn6r",
+        "text": " P2 — RÉPÉTITION : double \"puis\" dans la même phrase. → \"puis la posa à la base du bâton et referma les yeux.\" ",
+        "tags": [],
+        "line": 213,
+        "startOffset": 25590,
+        "endOffset": 25705,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — RÉPÉTITION : double \"puis\" dans la même phrase. → \"puis la posa à la base du bâton et referma les yeux.\" "
+        ],
+        "createdAt": 1788210125598,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "yijss5pbc",
+        "text": " P2 — ACCORD : \"à ses côté\" → \"à ses côtés\" (pluriel). ",
+        "tags": [],
+        "line": 227,
+        "startOffset": 26424,
+        "endOffset": 26483,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 4.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — ACCORD : \"à ses côté\" → \"à ses côtés\" (pluriel). "
+        ],
+        "createdAt": 1788210125432,
+        "isNativeComment": true,
+        "type": "comment"
+      }
+    ],
+    "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md": [
+      {
+        "id": "1sqfb65in",
+        "text": " STRUCTURE — OUVERTURE / MOTIF DES OISEAUX : \"Tant que les oiseaux chantaient, ils avançaient.\" — Meilleure ouverture possible. Elle boucle le motif sonore installé depuis ch.3 (silence des oiseaux = danger, chant = sécurité relative) et pose la règle de survie en une ligne. Compacte, juste, ne pas toucher. ",
+        "tags": [],
+        "line": 14,
+        "startOffset": 245,
+        "endOffset": 558,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — OUVERTURE / MOTIF DES OISEAUX : \"Tant que les oiseaux chantaient, ils avançaient.\" — Meilleure ouverture possible. Elle boucle le motif sonore installé depuis ch.3 (silence des oiseaux = danger, chant = sécurité relative) et pose la règle de survie en une ligne. Compacte, juste, ne pas toucher. "
+        ],
+        "createdAt": 1788387688385,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "xaduja1f9",
+        "text": " STRUCTURE — CONTINUITÉ AVEC CH.4 : Ch.4 se termine au crépuscule sur le plateau, au-dessus de la muraille. Ch.5 commence par \"la forêt s'était refermée derrière eux après la falaise\". Le lecteur ne sait pas comment le groupe est passé du plateau à la forêt — la fissure montait, le plateau était en hauteur. Cette transition géographique est escamotée. Une demi-ligne suffit à raccrocher les deux chapitres (\"ils avaient redescendu dans la nuit\" ou toute autre indication du chemin emprunté depuis le plateau). Sans ça, le lecteur attentif trébuche sur la géographie. ",
+        "tags": [],
+        "line": 18,
+        "startOffset": 784,
+        "endOffset": 1357,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — CONTINUITÉ AVEC CH.4 : Ch.4 se termine au crépuscule sur le plateau, au-dessus de la muraille. Ch.5 commence par \"la forêt s'était refermée derrière eux après la falaise\". Le lecteur ne sait pas comment le groupe est passé du plateau à la forêt — la fissure montait, le plateau était en hauteur. Cette transition géographique est escamotée. Une demi-ligne suffit à raccrocher les deux chapitres (\"ils avaient redescendu dans la nuit\" ou toute autre indication du chemin emprunté depuis le plateau). Sans ça, le lecteur attentif trébuche sur la géographie. "
+        ],
+        "createdAt": 1788387688924,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "nsedoi5lo",
+        "text": " P2 — RÉPÉTITION SYNTAXIQUE : \"Il le savait de la même façon qu'il savait que\" — double \"savait\" dans la même proposition. Légère friction de lecture, pas une faute. Option : \"Il le savait comme il savait que ses doigts…\" ou faire de la seconde partie une phrase indépendante. ",
+        "tags": [],
+        "line": 22,
+        "startOffset": 1801,
+        "endOffset": 2082,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — RÉPÉTITION SYNTAXIQUE : \"Il le savait de la même façon qu'il savait que\" — double \"savait\" dans la même proposition. Légère friction de lecture, pas une faute. Option : \"Il le savait comme il savait que ses doigts…\" ou faire de la seconde partie une phrase indépendante. "
+        ],
+        "createdAt": 1788387688941,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "adlhi8qa5",
+        "text": " P3 — PARAGRAPHE FORT : \"La fillette fixait le couteau.\" — sujet neutre, verbe simple, objet chargé. Deux phrases qui disent la situation entière sans l'expliquer (main valide = l'autre est paralysée ; phalanges blanchies = crispation extrême). Économie parfaite. ",
+        "tags": [],
+        "line": 26,
+        "startOffset": 2181,
+        "endOffset": 2449,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — PARAGRAPHE FORT : \"La fillette fixait le couteau.\" — sujet neutre, verbe simple, objet chargé. Deux phrases qui disent la situation entière sans l'expliquer (main valide = l'autre est paralysée ; phalanges blanchies = crispation extrême). Économie parfaite. "
+        ],
+        "createdAt": 1788387688321,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "sigs1pmd6",
+        "text": " P2 — FORMULATION : \"Son regard à lui était vide\" — pronom emphatique \"à lui\" techniquement correct mais légèrement contraint. Le référent est clair (on vient de lire \"Elle regardait souvent Eryan\"). \"Le regard d'Eryan était vide —\" ou même \"Son regard était vide —\" (sans \"à lui\") est plus direct et évite la confusion potentielle entre \"son\" (elle ? lui ?). ",
+        "tags": [],
+        "line": 32,
+        "startOffset": 2933,
+        "endOffset": 3297,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — FORMULATION : \"Son regard à lui était vide\" — pronom emphatique \"à lui\" techniquement correct mais légèrement contraint. Le référent est clair (on vient de lire \"Elle regardait souvent Eryan\"). \"Le regard d'Eryan était vide —\" ou même \"Son regard était vide —\" (sans \"à lui\") est plus direct et évite la confusion potentielle entre \"son\" (elle ? lui ?). "
+        ],
+        "createdAt": 1788387689073,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "vttncx5w3",
+        "text": " P3 — OUVERTURE DE LA PLAINE : \"La forêt recula. / Une plaine s'ouvrit —\" — sobriété exacte pour la plus grande respiration du roman. La liste (blé sauvage, orge, fleurs) passe du nourricier au lyrique : \"des fleurs qui couraient sur des lieues\" a une dynamique et un registre qui diffèrent légèrement des deux autres éléments. Mineur. \"Et à quelques dizaines de mètres dans les épis, seul, un arbre.\" — la virgule après \"seul\" isole le mot et lui donne tout son poids. Juste. ",
+        "tags": [],
+        "line": 38,
+        "startOffset": 3587,
+        "endOffset": 4068,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — OUVERTURE DE LA PLAINE : \"La forêt recula. / Une plaine s'ouvrit —\" — sobriété exacte pour la plus grande respiration du roman. La liste (blé sauvage, orge, fleurs) passe du nourricier au lyrique : \"des fleurs qui couraient sur des lieues\" a une dynamique et un registre qui diffèrent légèrement des deux autres éléments. Mineur. \"Et à quelques dizaines de mètres dans les épis, seul, un arbre.\" — la virgule après \"seul\" isole le mot et lui donne tout son poids. Juste. "
+        ],
+        "createdAt": 1788387688727,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "e9wjujrok",
+        "text": " P1 — COHÉRENCE MÉDICALE (À VÉRIFIER) : \"La douleur jaillit sous ses côtes — sèche, brûlante, trop haute pour être son bras.\" — Première apparition d'une douleur thoracique/interne. Jusqu'ici le venin progressait dans le bras (ch.3 : \"deux ou trois jours avant que ton bras soit entièrement paralysé — après ça il pourrait commencer à gagner le reste du corps\"). Cette douleur sous les côtes signale soit une hémorragie interne distincte du venin, soit une complication du venin atteignant d'autres organes. La cause exacte de la mort d'Eryan doit être cohérente avec le lore établi en ch.3. Si le venin seul suffit, l'ambiguïté de cette douleur peut rester. Si elle est distincte, une demi-ligne d'intériorité (pas une explication — une sensation qui dit \"ce n'est pas son bras\") clarifierait sans tout expliquer. ",
+        "tags": [],
+        "line": 42,
+        "startOffset": 4272,
+        "endOffset": 5091,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — COHÉRENCE MÉDICALE (À VÉRIFIER) : \"La douleur jaillit sous ses côtes — sèche, brûlante, trop haute pour être son bras.\" — Première apparition d'une douleur thoracique/interne. Jusqu'ici le venin progressait dans le bras (ch.3 : \"deux ou trois jours avant que ton bras soit entièrement paralysé — après ça il pourrait commencer à gagner le reste du corps\"). Cette douleur sous les côtes signale soit une hémorragie interne distincte du venin, soit une complication du venin atteignant d'autres organes. La cause exacte de la mort d'Eryan doit être cohérente avec le lore établi en ch.3. Si le venin seul suffit, l'ambiguïté de cette douleur peut rester. Si elle est distincte, une demi-ligne d'intériorité (pas une explication — une sensation qui dit \"ce n'est pas son bras\") clarifierait sans tout expliquer. "
+        ],
+        "createdAt": 1788387688412,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "aqb1u22cy",
+        "text": " P1 — CONJUGAISON : \"Le couteau tombea au sol\" → \"tomba\" (passé simple de \"tomber\" ; \"tombea\" n'existe pas). ",
+        "tags": [],
+        "line": 50,
+        "startOffset": 5579,
+        "endOffset": 5692,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — CONJUGAISON : \"Le couteau tombea au sol\" → \"tomba\" (passé simple de \"tomber\" ; \"tombea\" n'existe pas). "
+        ],
+        "createdAt": 1788387688719,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "c69ibm5cv",
+        "text": " P2 — COUTEAU QUI TOMBE : Le couteau est l'objet focal du début de chapitre. Il tombe ici sans qu'Eryan le ramasse. C'est le geste de capitulation le plus fort du chapitre — mais \"dans un petit bruit métallique\" minimise la charge. \"Un bruit métallique\" (sans \"petit\") ou l'absence de qualificatif suffirait. Plus important : le non-geste d'Eryan (il ne le ramasse pas) devrait être visible — une ligne comme \"Il ne bougea pas pour le reprendre.\" rend la capitulation explicite sans l'expliquer. ",
+        "tags": [],
+        "line": 52,
+        "startOffset": 5694,
+        "endOffset": 6194,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — COUTEAU QUI TOMBE : Le couteau est l'objet focal du début de chapitre. Il tombe ici sans qu'Eryan le ramasse. C'est le geste de capitulation le plus fort du chapitre — mais \"dans un petit bruit métallique\" minimise la charge. \"Un bruit métallique\" (sans \"petit\") ou l'absence de qualificatif suffirait. Plus important : le non-geste d'Eryan (il ne le ramasse pas) devrait être visible — une ligne comme \"Il ne bougea pas pour le reprendre.\" rend la capitulation explicite sans l'expliquer. "
+        ],
+        "createdAt": 1788387688834,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "b11gmqomg",
+        "text": " P1 — ACCORD : \"un nouvelle fois\" → \"une nouvelle fois\" (\"fois\" est féminin). ",
+        "tags": [],
+        "line": 56,
+        "startOffset": 6384,
+        "endOffset": 6466,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — ACCORD : \"un nouvelle fois\" → \"une nouvelle fois\" (\"fois\" est féminin). "
+        ],
+        "createdAt": 1788387688524,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "i3nc92ek5",
+        "text": " P2 — PONCTUATION : \"Sael qui avait tourné la tête vers son père se retourna dans un soupir.\" — relative non encadrée de virgules, ce qui crée une légère course à la lecture. Plus clair : \"Sael, qui avait tourné la tête vers son père, se retourna dans un soupir.\" ",
+        "tags": [],
+        "line": 58,
+        "startOffset": 6468,
+        "endOffset": 6736,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PONCTUATION : \"Sael qui avait tourné la tête vers son père se retourna dans un soupir.\" — relative non encadrée de virgules, ce qui crée une légère course à la lecture. Plus clair : \"Sael, qui avait tourné la tête vers son père, se retourna dans un soupir.\" "
+        ],
+        "createdAt": 1788387688608,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "sx7fypmlh",
+        "text": " P2 — \"se plaigna Sael une nouvelle fois\" : L'adverbe de répétition installe une habitude dans un moment qui vient d'atteindre une gravité nouvelle (Eryan s'est effondré contre l'arbre). Légère dissonance tonale. Envisager de supprimer \"une nouvelle fois\" pour que la plainte soit simplement la plainte d'un enfant dans cet instant, sans effet d'accumulation qui allège le moment. ",
+        "tags": [],
+        "line": 60,
+        "startOffset": 6738,
+        "endOffset": 7123,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"se plaigna Sael une nouvelle fois\" : L'adverbe de répétition installe une habitude dans un moment qui vient d'atteindre une gravité nouvelle (Eryan s'est effondré contre l'arbre). Légère dissonance tonale. Envisager de supprimer \"une nouvelle fois\" pour que la plainte soit simplement la plainte d'un enfant dans cet instant, sans effet d'accumulation qui allège le moment. "
+        ],
+        "createdAt": 1788387688878,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "pytlnc296",
+        "text": " P3 — \"une attention qui n'appartenait pas à son âge\" : Formule juste et sobre pour dire Elia en six mots. Ne pas toucher. ",
+        "tags": [],
+        "line": 64,
+        "startOffset": 7384,
+        "endOffset": 7511,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"une attention qui n'appartenait pas à son âge\" : Formule juste et sobre pour dire Elia en six mots. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688525,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "r9mb7au8s",
+        "text": " P3 — \"LA TOMBE DU GRAND-PÈRE\" : Elia appelle Thaelian \"le grand-père\" — logique enfantine, cohérente. La question renvoie au totem planté en ch.4 (totem de Thaelian pour Mael, récupéré sur Thaer, posé par Eryan sur la fissure). Ce sont quatre connexions imbriquées que le lecteur doit avoir maintenues entre les chapitres. Pour un lecteur lisant en sessions séparées, le lien peut s'affaiblir. Un micro-détail de rappel dans les lignes précédentes (pas une explication — une image, un geste) solidifierait ce fil sans alourdir. ",
+        "tags": [],
+        "line": 68,
+        "startOffset": 7587,
+        "endOffset": 8120,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"LA TOMBE DU GRAND-PÈRE\" : Elia appelle Thaelian \"le grand-père\" — logique enfantine, cohérente. La question renvoie au totem planté en ch.4 (totem de Thaelian pour Mael, récupéré sur Thaer, posé par Eryan sur la fissure). Ce sont quatre connexions imbriquées que le lecteur doit avoir maintenues entre les chapitres. Pour un lecteur lisant en sessions séparées, le lien peut s'affaiblir. Un micro-détail de rappel dans les lignes précédentes (pas une explication — une image, un geste) solidifierait ce fil sans alourdir. "
+        ],
+        "createdAt": 1788387688728,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "4kug8a4ag",
+        "text": " P2 — \"_Elle parlait._\" EN ITALIQUE : Pivot structurel majeur — premier mot d'Elia depuis le ch.1. La mise en scène est juste dans sa sobriété. L'italique se lit soit comme pensée d'Eryan (focalisation interne), soit comme intrusion du narrateur. Vérifier la cohérence avec les autres emplois d'italique dans le roman : si l'italique marque systématiquement la pensée d'un personnage, c'est la pensée d'Eryan ; si c'est la seule occurrence de ce type, c'est un décrochage de registre. ",
+        "tags": [],
+        "line": 72,
+        "startOffset": 8176,
+        "endOffset": 8665,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"_Elle parlait._\" EN ITALIQUE : Pivot structurel majeur — premier mot d'Elia depuis le ch.1. La mise en scène est juste dans sa sobriété. L'italique se lit soit comme pensée d'Eryan (focalisation interne), soit comme intrusion du narrateur. Vérifier la cohérence avec les autres emplois d'italique dans le roman : si l'italique marque systématiquement la pensée d'un personnage, c'est la pensée d'Eryan ; si c'est la seule occurrence de ce type, c'est un décrochage de registre. "
+        ],
+        "createdAt": 1788387688316,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "apk0wwef6",
+        "text": " P3 — SÉQUENCE GOURDE : \"une gorgée — une seule — et la rendit. Il la soupesa discrètement. Elle était presque aussi lourde qu'avant. Il la posa près de Sael sans rien dire.\" — Quatre gestes, aucune explication. Autodiscipline d'Elia, calcul silencieux d'Eryan, priorité à Sael : tout est là. Économie parfaite. Ne pas toucher. ",
+        "tags": [],
+        "line": 82,
+        "startOffset": 9163,
+        "endOffset": 9495,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — SÉQUENCE GOURDE : \"une gorgée — une seule — et la rendit. Il la soupesa discrètement. Elle était presque aussi lourde qu'avant. Il la posa près de Sael sans rien dire.\" — Quatre gestes, aucune explication. Autodiscipline d'Elia, calcul silencieux d'Eryan, priorité à Sael : tout est là. Économie parfaite. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688303,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "k9vla2w8b",
+        "text": " P2 — GLOSE APRÈS \"TU VAS MOURIR TOI AUSSI ?\" : La ligne qui suit explicite ce que la réplique dit déjà seule. \"Il n'y avait ni cruauté ni peur dans sa voix.\" est exact ; \"Seulement une sincérité nue, celle d'une enfant qui demandait ce qu'elle voulait réellement savoir.\" atténue la brutalité. Choix à peser : supprimer la glose et laisser la réplique nue ; ou tronquer à \"Il n'y avait ni cruauté ni peur. Seulement la question.\" — plus sec, même sens, moins explicatif. ",
+        "tags": [],
+        "line": 90,
+        "startOffset": 9747,
+        "endOffset": 10223,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — GLOSE APRÈS \"TU VAS MOURIR TOI AUSSI ?\" : La ligne qui suit explicite ce que la réplique dit déjà seule. \"Il n'y avait ni cruauté ni peur dans sa voix.\" est exact ; \"Seulement une sincérité nue, celle d'une enfant qui demandait ce qu'elle voulait réellement savoir.\" atténue la brutalité. Choix à peser : supprimer la glose et laisser la réplique nue ; ou tronquer à \"Il n'y avait ni cruauté ni peur. Seulement la question.\" — plus sec, même sens, moins explicatif. "
+        ],
+        "createdAt": 1788387688887,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "5jqmactfk",
+        "text": " P3 — \"le vent passa, suivant presque la respiration de Sael contre le tronc.\" : Une des meilleures images du chapitre. Elle relie le monde extérieur à la respiration de l'enfant endormi et dit discrètement que Sael est vivant et en paix pendant qu'Eryan est en train de mourir. Ne pas toucher. ",
+        "tags": [],
+        "line": 94,
+        "startOffset": 10381,
+        "endOffset": 10680,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"le vent passa, suivant presque la respiration de Sael contre le tronc.\" : Une des meilleures images du chapitre. Elle relie le monde extérieur à la respiration de l'enfant endormi et dit discrètement que Sael est vivant et en paix pendant qu'Eryan est en train de mourir. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688521,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "r8buo5fqm",
+        "text": " P2 — PREMIER EMPLOI DE \"VERMEIL\" : \"un filet vermeil resta sur sa manche.\" — Le même adjectif est utilisé plus loin pour l'œil du cavalier (\"un rouge vermeil ardent\"). Si le lien est intentionnel (couleur de la mort d'Eryan qui reparaît dans le premier regard du cavalier sur les enfants), c'est un choix défendable et subtil. Si c'est une coïncidence, différencier l'un des deux : \"écarlate\", \"carmin\", \"rouge sombre\" pour le sang ; ou changer l'œil du cavalier. ",
+        "tags": [],
+        "line": 98,
+        "startOffset": 11113,
+        "endOffset": 11582,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PREMIER EMPLOI DE \"VERMEIL\" : \"un filet vermeil resta sur sa manche.\" — Le même adjectif est utilisé plus loin pour l'œil du cavalier (\"un rouge vermeil ardent\"). Si le lien est intentionnel (couleur de la mort d'Eryan qui reparaît dans le premier regard du cavalier sur les enfants), c'est un choix défendable et subtil. Si c'est une coïncidence, différencier l'un des deux : \"écarlate\", \"carmin\", \"rouge sombre\" pour le sang ; ou changer l'œil du cavalier. "
+        ],
+        "createdAt": 1788387688253,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "91rr49ut0",
+        "text": " P2 — NON-RÉPONSE D'ERYAN À LA QUESTION DE FILIAMA : Eryan explique le totem (lanterne pour rejoindre Filiama) puis est coupé par la toux. La question suivante d'Elia (\"on ne pourra pas rejoindre Filiama… nous ?\") n'obtient jamais de réponse directe. Il pleure, puis taille le totem. La réponse est implicite (le totem = le chemin pour eux aussi). Vérifier si cette non-réponse est suffisamment lisible : un signe minimal d'Eryan (regard vers le morceau de bois avant de le ramasser, par exemple) reliant son action à la question d'Elia solidifierait le lien sans rien expliquer. ",
+        "tags": [],
+        "line": 100,
+        "startOffset": 11584,
+        "endOffset": 12168,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — NON-RÉPONSE D'ERYAN À LA QUESTION DE FILIAMA : Eryan explique le totem (lanterne pour rejoindre Filiama) puis est coupé par la toux. La question suivante d'Elia (\"on ne pourra pas rejoindre Filiama… nous ?\") n'obtient jamais de réponse directe. Il pleure, puis taille le totem. La réponse est implicite (le totem = le chemin pour eux aussi). Vérifier si cette non-réponse est suffisamment lisible : un signe minimal d'Eryan (regard vers le morceau de bois avant de le ramasser, par exemple) reliant son action à la question d'Elia solidifierait le lien sans rien expliquer. "
+        ],
+        "createdAt": 1788387688724,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mtn6nc5vq",
+        "text": " P1 — ORTHOGRAPHE : \"la rosé du matin\" → \"la rosée du matin\" (\"rosée\" = condensation matinale / dew ; \"rosé\" = vin ou adjectif de couleur). ",
+        "tags": [],
+        "line": 104,
+        "startOffset": 12458,
+        "endOffset": 12602,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — ORTHOGRAPHE : \"la rosé du matin\" → \"la rosée du matin\" (\"rosée\" = condensation matinale / dew ; \"rosé\" = vin ou adjectif de couleur). "
+        ],
+        "createdAt": 1788387688598,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "lkqwaflo7",
+        "text": " P2 — ACCORD : \"mélangé à l'odeur de la rosée du matin\" — s'accorde avec \"sang\" (masculin) → \"mélangé\" est correct grammaticalement. Mais si l'intention est que les deux odeurs se mêlent (sang + rosée), \"mêlée à l'odeur de la rosée\" (accordé avec \"odeur\", féminin) serait plus juste sémantiquement. À préciser. ",
+        "tags": [],
+        "line": 106,
+        "startOffset": 12604,
+        "endOffset": 12919,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — ACCORD : \"mélangé à l'odeur de la rosée du matin\" — s'accorde avec \"sang\" (masculin) → \"mélangé\" est correct grammaticalement. Mais si l'intention est que les deux odeurs se mêlent (sang + rosée), \"mêlée à l'odeur de la rosée\" (accordé avec \"odeur\", féminin) serait plus juste sémantiquement. À préciser. "
+        ],
+        "createdAt": 1788387688744,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "0akpaw5ec",
+        "text": " P3 — MORCEAU DE BOIS : La transition entre \"l'odeur du sang\" et \"un morceau de bois traînait dans l'herbe\" est une dissociation de perception — Elia détourne les yeux de la réalité d'Eryan vers quelque chose de concret. Psychologiquement juste pour une enfant. Le lecteur met quelques lignes à comprendre que ce bois deviendra le totem. Si c'est intentionnel (ne pas télégraphier), c'est bien joué. ",
+        "tags": [],
+        "line": 108,
+        "startOffset": 12921,
+        "endOffset": 13325,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — MORCEAU DE BOIS : La transition entre \"l'odeur du sang\" et \"un morceau de bois traînait dans l'herbe\" est une dissociation de perception — Elia détourne les yeux de la réalité d'Eryan vers quelque chose de concret. Psychologiquement juste pour une enfant. Le lecteur met quelques lignes à comprendre que ce bois deviendra le totem. Si c'est intentionnel (ne pas télégraphier), c'est bien joué. "
+        ],
+        "createdAt": 1788387689061,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "z2ezzj340",
+        "text": " P2 — \"nous ?\" : Le \"nous\" d'Elia inclut Sael et elle-même — ce ne sont pas seulement les morts qui ne peuvent pas rejoindre Filiama, ce sont aussi les vivants privés de rituel. Elle pose une question de théologie pratique. Ce \"nous\" mérite d'être conscient : si Eryan l'entend (et pleure après), c'est parce que cette question l'atteint au-delà de sa propre mort. Vérifier que ce sens est lisible dans la séquence. ",
+        "tags": [],
+        "line": 112,
+        "startOffset": 13414,
+        "endOffset": 13834,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"nous ?\" : Le \"nous\" d'Elia inclut Sael et elle-même — ce ne sont pas seulement les morts qui ne peuvent pas rejoindre Filiama, ce sont aussi les vivants privés de rituel. Elle pose une question de théologie pratique. Ce \"nous\" mérite d'être conscient : si Eryan l'entend (et pleure après), c'est parce que cette question l'atteint au-delà de sa propre mort. Vérifier que ce sens est lisible dans la séquence. "
+        ],
+        "createdAt": 1788387688554,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "qkfehrvcr",
+        "text": " P2 — \"Puis quelque chose changea sur le visage d'Eryan. Ses yeux brillèrent.\" : Le \"Puis\" introduit une légère causalité logique entre \"quelque chose qui changea\" et \"les yeux qui brillèrent\", alors que c'est le même mouvement. Unifier : \"Quelque chose changea sur le visage d'Eryan — ses yeux brillèrent.\" (tiret au lieu de \"Puis + point + nouvelle phrase). Plus compact, même sens. ",
+        "tags": [],
+        "line": 116,
+        "startOffset": 14027,
+        "endOffset": 14416,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"Puis quelque chose changea sur le visage d'Eryan. Ses yeux brillèrent.\" : Le \"Puis\" introduit une légère causalité logique entre \"quelque chose qui changea\" et \"les yeux qui brillèrent\", alors que c'est le même mouvement. Unifier : \"Quelque chose changea sur le visage d'Eryan — ses yeux brillèrent.\" (tiret au lieu de \"Puis + point + nouvelle phrase). Plus compact, même sens. "
+        ],
+        "createdAt": 1788387688167,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "fd8kikgb2",
+        "text": " P3 — \"Elle ne savait pas pourquoi il pleurait.\" : Fragment à double tranchant. Il dit quelque chose de juste sur Elia (elle n'a pas les références pour comprendre qu'un père pleure de répondre à la question de sa propre mort par les yeux d'un enfant). Mais il s'approche de la glose. Fonctionne en l'état — à avoir en tête si on cherche à élager le chapitre. ",
+        "tags": [],
+        "line": 120,
+        "startOffset": 14565,
+        "endOffset": 14929,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"Elle ne savait pas pourquoi il pleurait.\" : Fragment à double tranchant. Il dit quelque chose de juste sur Elia (elle n'a pas les références pour comprendre qu'un père pleure de répondre à la question de sa propre mort par les yeux d'un enfant). Mais il s'approche de la glose. Fonctionne en l'état — à avoir en tête si on cherche à élager le chapitre. "
+        ],
+        "createdAt": 1788387688705,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "wy54v5a1i",
+        "text": " P3 — \"Elle pensa aux histoires qu'on lui racontait sur le monde d'avant.\" : Le \"on\" est vague — culture collective ou Eryan en particulier (qui lui racontait des histoires dans la grotte, ch.2) ? Si c'est Eryan, le préciser (\"les histoires qu'il lui racontait\") créerait un lien interne fort : elle le regarde faire une chose simple, et c'est lui qui lui a appris à imaginer le monde ainsi. Si \"on\" est délibérément collectif (les adultes d'avant), garder — mais noter que le lecteur ayant lu ch.2 lira \"Eryan\" de toute façon. ",
+        "tags": [],
+        "line": 126,
+        "startOffset": 15641,
+        "endOffset": 16173,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"Elle pensa aux histoires qu'on lui racontait sur le monde d'avant.\" : Le \"on\" est vague — culture collective ou Eryan en particulier (qui lui racontait des histoires dans la grotte, ch.2) ? Si c'est Eryan, le préciser (\"les histoires qu'il lui racontait\") créerait un lien interne fort : elle le regarde faire une chose simple, et c'est lui qui lui a appris à imaginer le monde ainsi. Si \"on\" est délibérément collectif (les adultes d'avant), garder — mais noter que le lecteur ayant lu ch.2 lira \"Eryan\" de toute façon. "
+        ],
+        "createdAt": 1788387688781,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "6wgsj6eia",
+        "text": " P3 — \"des hommes sous le soleil, faisant des choses simples sans avoir besoin de se presser.\" : Une des plus belles lignes du chapitre dans sa discrétion. Elle rend la mort d'Eryan presque belle — un homme qui fait une chose simple sous le soleil. Ne pas toucher. ",
+        "tags": [],
+        "line": 128,
+        "startOffset": 16175,
+        "endOffset": 16444,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"des hommes sous le soleil, faisant des choses simples sans avoir besoin de se presser.\" : Une des plus belles lignes du chapitre dans sa discrétion. Elle rend la mort d'Eryan presque belle — un homme qui fait une chose simple sous le soleil. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688315,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "e3ltxjx1t",
+        "text": " P2 — \"L'enfant\" : Seule occurrence de cette désignation dans un chapitre où la petite fille est systématiquement appelée \"la fillette\" ou \"elle\". Légère rupture dans la voix narrative. \"La fillette la prit pourtant sans hésiter\" serait cohérent avec le registre établi. ",
+        "tags": [],
+        "line": 132,
+        "startOffset": 16759,
+        "endOffset": 17034,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"L'enfant\" : Seule occurrence de cette désignation dans un chapitre où la petite fille est systématiquement appelée \"la fillette\" ou \"elle\". Légère rupture dans la voix narrative. \"La fillette la prit pourtant sans hésiter\" serait cohérent avec le registre établi. "
+        ],
+        "createdAt": 1788387688899,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "incsawgpq",
+        "text": " P2 — \"Elle ne ressemblait en rien à celle que le grand-père avait façonnée.\" : Comparaison belle et juste. Demande au lecteur quatre connexions imbriquées (totem Thaelian ch.2 → totem récupéré sur Thaer ch.4 → totem planté pour Thaelian ch.4 → comparaison ici). Voir note sur ce lien plus haut. ",
+        "tags": [],
+        "line": 134,
+        "startOffset": 17036,
+        "endOffset": 17336,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"Elle ne ressemblait en rien à celle que le grand-père avait façonnée.\" : Comparaison belle et juste. Demande au lecteur quatre connexions imbriquées (totem Thaelian ch.2 → totem récupéré sur Thaer ch.4 → totem planté pour Thaelian ch.4 → comparaison ici). Voir note sur ce lien plus haut. "
+        ],
+        "createdAt": 1788387688176,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mcmsgbths",
+        "text": " P2 — PAUSE ABSENTE : Entre \"vous ne pourrez jamais vous perdre.\" et la réplique suivante, il manque un battement. Le don du totem est l'acte de transmission central du chapitre. Enchaîner immédiatement avec \"Eryan lui sourit alors. 'Comment tu t'appelles ?'\" écrase ce moment. Un saut de paragraphe après \"vous perdre.\" permettrait au lecteur de respirer. ",
+        "tags": [],
+        "line": 138,
+        "startOffset": 17401,
+        "endOffset": 17762,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — PAUSE ABSENTE : Entre \"vous ne pourrez jamais vous perdre.\" et la réplique suivante, il manque un battement. Le don du totem est l'acte de transmission central du chapitre. Enchaîner immédiatement avec \"Eryan lui sourit alors. 'Comment tu t'appelles ?'\" écrase ce moment. Un saut de paragraphe après \"vous perdre.\" permettrait au lecteur de respirer. "
+        ],
+        "createdAt": 1788387688541,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "y6kt5io4k",
+        "text": " P2 — ORDRE DRAMATIQUE : Eryan donne le totem AVANT de demander le nom d'Elia. Il lui offre quelque chose sans condition d'identité — c'est beau. Mais \"Très bien… Elia Serdhal.\" (après le nom) suggère que connaître ce nom change quelque chose pour lui. Si c'est le cas, la tension entre \"je donne avant de savoir qui tu es\" et \"je veux quand même savoir\" devrait être légèrement plus visible — même par un seul regard d'Eryan qui cherche son visage. ",
+        "tags": [],
+        "line": 140,
+        "startOffset": 17764,
+        "endOffset": 18218,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — ORDRE DRAMATIQUE : Eryan donne le totem AVANT de demander le nom d'Elia. Il lui offre quelque chose sans condition d'identité — c'est beau. Mais \"Très bien… Elia Serdhal.\" (après le nom) suggère que connaître ce nom change quelque chose pour lui. Si c'est le cas, la tension entre \"je donne avant de savoir qui tu es\" et \"je veux quand même savoir\" devrait être légèrement plus visible — même par un seul regard d'Eryan qui cherche son visage. "
+        ],
+        "createdAt": 1788387688904,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "w9opdjxuo",
+        "text": " P2 — \"alors\" : \"Eryan lui sourit alors.\" — \"alors\" porte une causalité logique là où le lien est émotionnel. Le sourire clôt quelque chose, il n'en découle pas. \"Il lui sourit.\" ou \"Il sourit.\" (sans \"alors\") est plus net. ",
+        "tags": [],
+        "line": 144,
+        "startOffset": 18325,
+        "endOffset": 18553,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"alors\" : \"Eryan lui sourit alors.\" — \"alors\" porte une causalité logique là où le lien est émotionnel. Le sourire clôt quelque chose, il n'en découle pas. \"Il lui sourit.\" ou \"Il sourit.\" (sans \"alors\") est plus net. "
+        ],
+        "createdAt": 1788387688465,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "8tsm5tehx",
+        "text": " P3 — BASCULEMENT DE FOCALISATION : \"Elia\" apparaît ici pour la première fois dans la narration (pas seulement en dialogue). Le narrateur cesse d'appeler la fillette \"la fillette\". Ce basculement doit être tenu jusqu'à la fin du chapitre — vérifier que \"la fillette\" ne réapparaît plus après ce point, sauf si la focalisation revient vers un personnage qui ne connaît pas son nom (le cavalier en fin de chapitre). ",
+        "tags": [],
+        "line": 148,
+        "startOffset": 18761,
+        "endOffset": 19179,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — BASCULEMENT DE FOCALISATION : \"Elia\" apparaît ici pour la première fois dans la narration (pas seulement en dialogue). Le narrateur cesse d'appeler la fillette \"la fillette\". Ce basculement doit être tenu jusqu'à la fin du chapitre — vérifier que \"la fillette\" ne réapparaît plus après ce point, sauf si la focalisation revient vers un personnage qui ne connaît pas son nom (le cavalier en fin de chapitre). "
+        ],
+        "createdAt": 1788387688901,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "qum3em1y6",
+        "text": " P3 — \"La voix d'Eryan s'éteignait peu à peu.\" : Formule exacte et économique. L'imparfait duratif (\"s'éteignait\") contre le reste du récit au passé simple crée un effet de ralenti juste pour ce moment. Ne pas toucher. ",
+        "tags": [],
+        "line": 150,
+        "startOffset": 19181,
+        "endOffset": 19404,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"La voix d'Eryan s'éteignait peu à peu.\" : Formule exacte et économique. L'imparfait duratif (\"s'éteignait\") contre le reste du récit au passé simple crée un effet de ralenti juste pour ce moment. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688322,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "629qsawe7",
+        "text": " P2 — RÉACTION AU NOM \"SERDHAL\" : \"À ce nom, Eryan eut un léger souffle amusé par le nez.\" — Le lecteur n'a aucune clé pour comprendre cette réaction. Deux lectures possibles : (A) Eryan connaît les Serdhal — si c'est le cas, une ligne très courte d'intériorité (\"Il connaissait ce nom.\") transforme l'ambiguïté en tension narrative consciente ; (B) la réaction est de la tendresse amusée devant une petite fille qui \"croit\" se souvenir de sa famille — mais cette lecture affaiblit la portée potentielle du nom. À clarifier selon l'intention. Vérifier dans le vault si les Serdhal ont une entrée. ",
+        "tags": [],
+        "line": 156,
+        "startOffset": 19633,
+        "endOffset": 20234,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — RÉACTION AU NOM \"SERDHAL\" : \"À ce nom, Eryan eut un léger souffle amusé par le nez.\" — Le lecteur n'a aucune clé pour comprendre cette réaction. Deux lectures possibles : (A) Eryan connaît les Serdhal — si c'est le cas, une ligne très courte d'intériorité (\"Il connaissait ce nom.\") transforme l'ambiguïté en tension narrative consciente ; (B) la réaction est de la tendresse amusée devant une petite fille qui \"croit\" se souvenir de sa famille — mais cette lecture affaiblit la portée potentielle du nom. À clarifier selon l'intention. Vérifier dans le vault si les Serdhal ont une entrée. "
+        ],
+        "createdAt": 1788387688773,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "sd786ujvg",
+        "text": " P3 — LIGNE FORTE : \"Chaque fois qu'il cessait de respirer, elle comptait presque malgré elle le temps qu'il mettait avant de recommencer.\" — Une des meilleures lignes du chapitre. Dévastateur, parfaitement enfantin dans sa logique. Ne pas toucher. ",
+        "tags": [],
+        "line": 166,
+        "startOffset": 20505,
+        "endOffset": 20758,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — LIGNE FORTE : \"Chaque fois qu'il cessait de respirer, elle comptait presque malgré elle le temps qu'il mettait avant de recommencer.\" — Une des meilleures lignes du chapitre. Dévastateur, parfaitement enfantin dans sa logique. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688645,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "523xqu4p5",
+        "text": " P2 — CLARTÉ : \"C'est alors seulement qu'elle remarqua que sa vue s'était troublée.\" — dit les larmes d'Elia par l'effet (vue brouillée). Cohérent avec son personnage (elle s'observe de l'extérieur). Mais la phrase arrive immédiatement après \"Eryan s'affaissait\" — le sujet vient de changer. \"Sa vue\" peut flotter un instant entre Elia et Eryan. Le \"Elle acquiesça\" qui précède clarifie, mais la transition rapide crée un micro-flottement de lecture. ",
+        "tags": [],
+        "line": 176,
+        "startOffset": 21123,
+        "endOffset": 21578,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — CLARTÉ : \"C'est alors seulement qu'elle remarqua que sa vue s'était troublée.\" — dit les larmes d'Elia par l'effet (vue brouillée). Cohérent avec son personnage (elle s'observe de l'extérieur). Mais la phrase arrive immédiatement après \"Eryan s'affaissait\" — le sujet vient de changer. \"Sa vue\" peut flotter un instant entre Elia et Eryan. Le \"Elle acquiesça\" qui précède clarifie, mais la transition rapide crée un micro-flottement de lecture. "
+        ],
+        "createdAt": 1788387688263,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "3owmuzl7m",
+        "text": " P2 — \"CE N'ÉTAIT PAS SON NOM.\" : Ligne à peser. Elle signale explicitement qu'Eryan a appelé la fillette \"Sael\" (confusion du mourant). Le lecteur perspicace peut l'inférer seul depuis \"Sael… Maintenant, je vais fermer un peu les ye—\" + \"Elle ne le corrigea pas.\" La glose rassure ceux qui passeraient à côté mais atténue l'effet. Décision à l'auteur : ambiguïté légère (supprimer) ou lisibilité garantie (garder). ",
+        "tags": [],
+        "line": 182,
+        "startOffset": 21799,
+        "endOffset": 22219,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"CE N'ÉTAIT PAS SON NOM.\" : Ligne à peser. Elle signale explicitement qu'Eryan a appelé la fillette \"Sael\" (confusion du mourant). Le lecteur perspicace peut l'inférer seul depuis \"Sael… Maintenant, je vais fermer un peu les ye—\" + \"Elle ne le corrigea pas.\" La glose rassure ceux qui passeraient à côté mais atténue l'effet. Décision à l'auteur : ambiguïté légère (supprimer) ou lisibilité garantie (garder). "
+        ],
+        "createdAt": 1788387688939,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "reyiv1kdv",
+        "text": " P3 — MORT D'ERYAN : \"La respiration d'Eryan s'était tue.\" — Exacte et sobre. Cohérent avec le traitement de toutes les autres morts du roman (Thaelian hors-champ, Varell dans un bruit, Isealth sans voix). La mort silencieuse d'Eryan, la plus lente et la plus intime de toute la nouvelle, mérite ce traitement. Ne pas modifier. ",
+        "tags": [],
+        "line": 184,
+        "startOffset": 22221,
+        "endOffset": 22553,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — MORT D'ERYAN : \"La respiration d'Eryan s'était tue.\" — Exacte et sobre. Cohérent avec le traitement de toutes les autres morts du roman (Thaelian hors-champ, Varell dans un bruit, Isealth sans voix). La mort silencieuse d'Eryan, la plus lente et la plus intime de toute la nouvelle, mérite ce traitement. Ne pas modifier. "
+        ],
+        "createdAt": 1788387688361,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "6i61vsj6e",
+        "text": " P2 — \"Elle déversa tout — des sanglots qu'elle étouffait contre lui, des cris qu'elle ravalait.\" : Tension interne dans la formule : \"déversa tout\" suggère une libération totale ; \"étouffait\" et \"ravalait\" disent le contraire (tout est retenu ou à moitié sorti). L'intention est juste (elle laisse sortir ce qu'elle peut tout en étouffant ce qui pourrait attirer les monstres) — mais \"déversa\" n'est pas le bon verbe pour quelque chose qu'on retient. Envisager : \"Elle céda — des sanglots qu'elle étouffait contre lui, des cris qu'elle ravalait.\" ou \"Tout sortit à demi — des sanglots contre lui, des cris qu'elle ravalait avant qu'ils naissent.\" ",
+        "tags": [],
+        "line": 188,
+        "startOffset": 22918,
+        "endOffset": 23570,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"Elle déversa tout — des sanglots qu'elle étouffait contre lui, des cris qu'elle ravalait.\" : Tension interne dans la formule : \"déversa tout\" suggère une libération totale ; \"étouffait\" et \"ravalait\" disent le contraire (tout est retenu ou à moitié sorti). L'intention est juste (elle laisse sortir ce qu'elle peut tout en étouffant ce qui pourrait attirer les monstres) — mais \"déversa\" n'est pas le bon verbe pour quelque chose qu'on retient. Envisager : \"Elle céda — des sanglots qu'elle étouffait contre lui, des cris qu'elle ravalait.\" ou \"Tout sortit à demi — des sanglots contre lui, des cris qu'elle ravalait avant qu'ils naissent.\" "
+        ],
+        "createdAt": 1788387689058,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "to1vun21h",
+        "text": " P3 — OISEAUX : L'image des deux oiseaux construisant ensemble fonctionne car elle reste au niveau de l'observation d'Elia (elle \"regarde\", elle ne \"comprend\" pas). Deux ajustements mineurs : (1) \"un petit tas en construction\" → \"autour du petit amas\" : répétition de l'idée de construction par deux désignations proches dans le même paragraphe. Varier : \"sur un petit tas\" → \"autour du nid\" ou \"autour du début de nid\". (2) L'image est légèrement plus symboliste que le reste du chapitre — surveiller qu'elle reste dans la perception brute d'Elia et non dans une lecture du narrateur. En l'état, elle y reste. ",
+        "tags": [],
+        "line": 194,
+        "startOffset": 24017,
+        "endOffset": 24632,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — OISEAUX : L'image des deux oiseaux construisant ensemble fonctionne car elle reste au niveau de l'observation d'Elia (elle \"regarde\", elle ne \"comprend\" pas). Deux ajustements mineurs : (1) \"un petit tas en construction\" → \"autour du petit amas\" : répétition de l'idée de construction par deux désignations proches dans le même paragraphe. Varier : \"sur un petit tas\" → \"autour du nid\" ou \"autour du début de nid\". (2) L'image est légèrement plus symboliste que le reste du chapitre — surveiller qu'elle reste dans la perception brute d'Elia et non dans une lecture du narrateur. En l'état, elle y reste. "
+        ],
+        "createdAt": 1788387688157,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "b3j0xw5im",
+        "text": " P2 — \"les mains ouvertes de chaque côté\" : Continuité du couteau à vérifier. Eryan a taillé le totem avec le couteau (ses doigts valides le cherchent). Il tend le totem à Elia. Le couteau n'est plus mentionné jusqu'au moment où Elia le ramasse \"dans la main ouverte d'Eryan.\" Si le couteau est dans sa main, alors cette main n'est pas strictement \"ouverte\". Et son bras gauche (paralysé) pendant de l'autre côté ne peut pas être \"ouvert\" symétriquement. \"Les mains ouvertes de chaque côté\" implique une symétrie qui n'est pas cohérente avec son état physique. À vérifier : couteau posé → dans sa main ouverte → \"la main ouverte\" (singulier, bras valide) serait plus précis. ",
+        "tags": [],
+        "line": 198,
+        "startOffset": 24971,
+        "endOffset": 25650,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"les mains ouvertes de chaque côté\" : Continuité du couteau à vérifier. Eryan a taillé le totem avec le couteau (ses doigts valides le cherchent). Il tend le totem à Elia. Le couteau n'est plus mentionné jusqu'au moment où Elia le ramasse \"dans la main ouverte d'Eryan.\" Si le couteau est dans sa main, alors cette main n'est pas strictement \"ouverte\". Et son bras gauche (paralysé) pendant de l'autre côté ne peut pas être \"ouvert\" symétriquement. \"Les mains ouvertes de chaque côté\" implique une symétrie qui n'est pas cohérente avec son état physique. À vérifier : couteau posé → dans sa main ouverte → \"la main ouverte\" (singulier, bras valide) serait plus précis. "
+        ],
+        "createdAt": 1788387689111,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "1u18fr2ev",
+        "text": " P1 — ORTHOGRAPHE : \"se deplaça\" → \"se déplaça\" (accent manquant sur le premier 'e'). ",
+        "tags": [],
+        "line": 202,
+        "startOffset": 25973,
+        "endOffset": 26063,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — ORTHOGRAPHE : \"se deplaça\" → \"se déplaça\" (accent manquant sur le premier 'e'). "
+        ],
+        "createdAt": 1788387689113,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "1ltqze53v",
+        "text": " P2 — \"futale\" : Terme rare ou spécifique à l'univers. Si c'est un vêtement canonique du lore de Lamia, vérifier dans le vault. Si le lecteur ne peut pas déduire de contexte que c'est un vêtement avec des poches (pantalon, jupe ?), une précision minimale (\"la poche de son futale, un pantalon de toile\") éviterait une opacité involontaire. ",
+        "tags": [],
+        "line": 204,
+        "startOffset": 26065,
+        "endOffset": 26409,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"futale\" : Terme rare ou spécifique à l'univers. Si c'est un vêtement canonique du lore de Lamia, vérifier dans le vault. Si le lecteur ne peut pas déduire de contexte que c'est un vêtement avec des poches (pantalon, jupe ?), une précision minimale (\"la poche de son futale, un pantalon de toile\") éviterait une opacité involontaire. "
+        ],
+        "createdAt": 1788387688205,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "0i9opizae",
+        "text": " P2 — \"elle ressemblait plus à un animal qu'autre chose\" : Juste et important. Eryan a taillé avec un seul bras valide, en mourant, rapidement. La sculpture est imparfaite. Elia prend le geste, pas l'objet. C'est le cœur du personnage. ",
+        "tags": [],
+        "line": 206,
+        "startOffset": 26411,
+        "endOffset": 26651,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"elle ressemblait plus à un animal qu'autre chose\" : Juste et important. Eryan a taillé avec un seul bras valide, en mourant, rapidement. La sculpture est imparfaite. Elia prend le geste, pas l'objet. C'est le cœur du personnage. "
+        ],
+        "createdAt": 1788387688551,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "tggnh7r1a",
+        "text": " P1 — CONJUGAISON : \"l'avait fait sursauté\" → \"l'avait fait sursauter\" (après \"faire\" + infinitif, pas d'accord du participe). ",
+        "tags": [],
+        "line": 210,
+        "startOffset": 26787,
+        "endOffset": 26918,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — CONJUGAISON : \"l'avait fait sursauté\" → \"l'avait fait sursauter\" (après \"faire\" + infinitif, pas d'accord du participe). "
+        ],
+        "createdAt": 1788387688927,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "51grubp4y",
+        "text": " P1 — PONCTUATION : \"Qu.. Qu'est-ce\" — les points de suspension s'écrivent en trois points \"…\", pas deux. → \"Qu… Qu'est-ce qui se passe ?\" ",
+        "tags": [],
+        "line": 212,
+        "startOffset": 26920,
+        "endOffset": 27063,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — PONCTUATION : \"Qu.. Qu'est-ce\" — les points de suspension s'écrivent en trois points \"…\", pas deux. → \"Qu… Qu'est-ce qui se passe ?\" "
+        ],
+        "createdAt": 1788387689060,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "x03jw9pi4",
+        "text": " P2 — BÉGAIEMENT PRÉMATURÉ : Le bégaiement de Sael au réveil est prématuré. Il se réveille encore somnolent, sans savoir ce qui se passe — ce n'est pas le moment du choc. Le bégaiement comme signe de trauma serait plus juste quand il secoue son père et que la réalité s'impose. Un réveil confus mais non bégayant : \"Qu'est-ce qui se passe ?\" (simple, somnolent) serait plus cohérent avec l'état du personnage à cet instant. ",
+        "tags": [],
+        "line": 214,
+        "startOffset": 27065,
+        "endOffset": 27493,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — BÉGAIEMENT PRÉMATURÉ : Le bégaiement de Sael au réveil est prématuré. Il se réveille encore somnolent, sans savoir ce qui se passe — ce n'est pas le moment du choc. Le bégaiement comme signe de trauma serait plus juste quand il secoue son père et que la réalité s'impose. Un réveil confus mais non bégayant : \"Qu'est-ce qui se passe ?\" (simple, somnolent) serait plus cohérent avec l'état du personnage à cet instant. "
+        ],
+        "createdAt": 1788387688206,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "kglssbmec",
+        "text": " P1 — MAJUSCULE : \"Et tes yeux ? tu as pleuré ?\" → \"Tu\" avec majuscule après un point d'interrogation. ",
+        "tags": [],
+        "line": 218,
+        "startOffset": 27582,
+        "endOffset": 27689,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — MAJUSCULE : \"Et tes yeux ? tu as pleuré ?\" → \"Tu\" avec majuscule après un point d'interrogation. "
+        ],
+        "createdAt": 1788387688722,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "9wqs3zdqf",
+        "text": " P1 — PONCTUATION : Double ponctuation finale fautive — le point à l'intérieur du guillemet suffit. → « …tu as pleuré ? » (supprimer le \".\" après le guillemet fermant). ",
+        "tags": [],
+        "line": 220,
+        "startOffset": 27691,
+        "endOffset": 27864,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — PONCTUATION : Double ponctuation finale fautive — le point à l'intérieur du guillemet suffit. → « …tu as pleuré ? » (supprimer le \".\" après le guillemet fermant). "
+        ],
+        "createdAt": 1788387688831,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "m841sz8eh",
+        "text": " P2 — DIALOGUE DE SAEL : La double question (la terre + les yeux d'Elia) est juste dans son enfantillage — il observe l'anormal avant de nommer la mort. Mais les deux questions collées sans pause créent un effet de liste qui dilue l'impact de chacune. Un bref paragraphe entre les deux permettrait à chacune de peser. ",
+        "tags": [],
+        "line": 222,
+        "startOffset": 27866,
+        "endOffset": 28188,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — DIALOGUE DE SAEL : La double question (la terre + les yeux d'Elia) est juste dans son enfantillage — il observe l'anormal avant de nommer la mort. Mais les deux questions collées sans pause créent un effet de liste qui dilue l'impact de chacune. Un bref paragraphe entre les deux permettrait à chacune de peser. "
+        ],
+        "createdAt": 1788387689006,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "l8y07bfee",
+        "text": " P1 — CONJUGAISON : \"Elia du reprendre\" → \"dut\" (passé simple de \"devoir\" — \"du\" sans accent = article partitif). ",
+        "tags": [],
+        "line": 226,
+        "startOffset": 28256,
+        "endOffset": 28374,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — CONJUGAISON : \"Elia du reprendre\" → \"dut\" (passé simple de \"devoir\" — \"du\" sans accent = article partitif). "
+        ],
+        "createdAt": 1788387688396,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "qaoeq5tn4",
+        "text": " P1 — ACCORD : \"suivi d'une longue expiration\" → \"suivie\" (accord avec \"une respiration\", féminin). ",
+        "tags": [],
+        "line": 228,
+        "startOffset": 28376,
+        "endOffset": 28480,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — ACCORD : \"suivi d'une longue expiration\" → \"suivie\" (accord avec \"une respiration\", féminin). "
+        ],
+        "createdAt": 1788387688516,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "o3estotje",
+        "text": " P2 — FORMULATION : \"dut reprendre une respiration suivie d'une longue expiration\" est physiologiquement redondant (une respiration est par définition suivie d'une expiration). L'intention est juste (Elia se calme avant de parler). Option plus simple : \"Elia prit une longue inspiration.\" ou \"Elia inspira, puis expira lentement.\" ",
+        "tags": [],
+        "line": 230,
+        "startOffset": 28482,
+        "endOffset": 28817,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — FORMULATION : \"dut reprendre une respiration suivie d'une longue expiration\" est physiologiquement redondant (une respiration est par définition suivie d'une expiration). L'intention est juste (Elia se calme avant de parler). Option plus simple : \"Elia prit une longue inspiration.\" ou \"Elia inspira, puis expira lentement.\" "
+        ],
+        "createdAt": 1788387688622,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "qc6kx3c2i",
+        "text": " P1 — PONCTUATION : Le point doit être à l'intérieur des guillemets : « Ton papa est mort. » ",
+        "tags": [],
+        "line": 234,
+        "startOffset": 28844,
+        "endOffset": 28941,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — PONCTUATION : Le point doit être à l'intérieur des guillemets : « Ton papa est mort. » "
+        ],
+        "createdAt": 1788387688984,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "167wqdlg1",
+        "text": " P3 — \"Un petit rire lui échappa — bref, incertain —\" : Un des moments les plus précis du chapitre. Le rire comme mécanisme de défense devant l'inacceptable est psychologiquement exact et rare dans la fiction. Ne pas toucher. ",
+        "tags": [],
+        "line": 238,
+        "startOffset": 29047,
+        "endOffset": 29277,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"Un petit rire lui échappa — bref, incertain —\" : Un des moments les plus précis du chapitre. Le rire comme mécanisme de défense devant l'inacceptable est psychologiquement exact et rare dans la fiction. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688187,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "cvrdo90nx",
+        "text": " P3 — SÉQUENCE DÉCOUVERTE DE LA MORT : \"Il le secoua doucement. Rien. Il le secoua encore, un peu plus fort.\" — Calibrage parfait. La progression des gestes dit l'incrédulité sans la nommer. Ne pas toucher. ",
+        "tags": [],
+        "line": 246,
+        "startOffset": 29593,
+        "endOffset": 29804,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — SÉQUENCE DÉCOUVERTE DE LA MORT : \"Il le secoua doucement. Rien. Il le secoua encore, un peu plus fort.\" — Calibrage parfait. La progression des gestes dit l'incrédulité sans la nommer. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688733,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "jg0qeqv7c",
+        "text": " P3 — \"elle ne savait pas quoi faire de ses mains\" : Un des détails les plus justes du chapitre. Le malaise physique d'un enfant qui ne sait pas comment tenir son corps devant la douleur d'un autre. Ne pas toucher. ",
+        "tags": [],
+        "line": 250,
+        "startOffset": 30019,
+        "endOffset": 30238,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"elle ne savait pas quoi faire de ses mains\" : Un des détails les plus justes du chapitre. Le malaise physique d'un enfant qui ne sait pas comment tenir son corps devant la douleur d'un autre. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688159,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "z4ac9xuq8",
+        "text": " P2 — \"Quand les sanglots de Sael commencèrent à porter trop loin dans la plaine\" : Le passage de la compassion (\"elle le laissa faire\") au pragmatisme de survie est exact pour le personnage d'Elia. Mais \"porter trop loin\" est légèrement abstrait sans justification immédiate. Le lecteur comprend (les monstres chassent au son — établi depuis ch.2), mais une demi-phrase d'intériorité implicite d'Elia renforcerait sa logique sans l'expliquer : \"assez fort pour s'entendre de loin\" ou même juste \"pour porter.\" ",
+        "tags": [],
+        "line": 252,
+        "startOffset": 30240,
+        "endOffset": 30755,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"Quand les sanglots de Sael commencèrent à porter trop loin dans la plaine\" : Le passage de la compassion (\"elle le laissa faire\") au pragmatisme de survie est exact pour le personnage d'Elia. Mais \"porter trop loin\" est légèrement abstrait sans justification immédiate. Le lecteur comprend (les monstres chassent au son — établi depuis ch.2), mais une demi-phrase d'intériorité implicite d'Elia renforcerait sa logique sans l'expliquer : \"assez fort pour s'entendre de loin\" ou même juste \"pour porter.\" "
+        ],
+        "createdAt": 1788387688380,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "fwh7eqs63",
+        "text": " P3 — \"la courroie lui tomba à mi-bras, elle la remonta\" : Détail physique parfait. La besace est trop grande pour une enfant. Ce geste dit sans un mot le rôle que le corps d'Elia ne possède pas encore mais qu'elle endosse quand même. Ne pas toucher. ",
+        "tags": [],
+        "line": 264,
+        "startOffset": 31338,
+        "endOffset": 31593,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"la courroie lui tomba à mi-bras, elle la remonta\" : Détail physique parfait. La besace est trop grande pour une enfant. Ce geste dit sans un mot le rôle que le corps d'Elia ne possède pas encore mais qu'elle endosse quand même. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688478,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "fx4wrj4hl",
+        "text": " P3 — ARGUMENT D'ELIA : Elle ne force pas Sael — elle lui donne une raison qui vient de son père. Elle ne console pas, elle oblige par la logique. \"Si on reste là, ça arrivera pas.\" est le contraire de toute consolation, et c'est exactement ce qui fait partir Sael. Une des meilleures lignes du chapitre dans sa sécheresse. ",
+        "tags": [],
+        "line": 268,
+        "startOffset": 31851,
+        "endOffset": 32179,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — ARGUMENT D'ELIA : Elle ne force pas Sael — elle lui donne une raison qui vient de son père. Elle ne console pas, elle oblige par la logique. \"Si on reste là, ça arrivera pas.\" est le contraire de toute consolation, et c'est exactement ce qui fait partir Sael. Une des meilleures lignes du chapitre dans sa sécheresse. "
+        ],
+        "createdAt": 1788387688991,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "ncktfdanh",
+        "text": " P3 — \"le bruit d'une gourde qu'on attrape. Puis des pas dans les épis.\" : Deux sons au lieu d'une action visible. La décision de Sael existe seulement dans ces deux bruits. Maintient la focalisation sur Elia (dos tourné) tout en montrant la capitulation de Sael. Économie parfaite. Ne pas toucher. ",
+        "tags": [],
+        "line": 272,
+        "startOffset": 32309,
+        "endOffset": 32612,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"le bruit d'une gourde qu'on attrape. Puis des pas dans les épis.\" : Deux sons au lieu d'une action visible. La décision de Sael existe seulement dans ces deux bruits. Maintient la focalisation sur Elia (dos tourné) tout en montrant la capitulation de Sael. Économie parfaite. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688449,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "kc24q73oo",
+        "text": " P2 — SAUT TEMPOREL : \"Le soleil était déjà haut\" marque un saut de plusieurs heures depuis \"Ils marchèrent.\" Acceptable et cohérent avec la narration elliptique du roman. Vérifier la chronologie complète : ch.4 se termine au crépuscule → marche de nuit (ch.5) → aube (plaine + arbre) → matin (mort d'Eryan + deuil de Sael) → milieu de journée (marche). Le temps passé sous l'arbre (dialogue + totem + mort + deuil + départ de Sael) doit être compatible avec un soleil \"déjà haut\" à mi-journée. Plausible mais à vérifier. ",
+        "tags": [],
+        "line": 276,
+        "startOffset": 32746,
+        "endOffset": 33272,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — SAUT TEMPOREL : \"Le soleil était déjà haut\" marque un saut de plusieurs heures depuis \"Ils marchèrent.\" Acceptable et cohérent avec la narration elliptique du roman. Vérifier la chronologie complète : ch.4 se termine au crépuscule → marche de nuit (ch.5) → aube (plaine + arbre) → matin (mort d'Eryan + deuil de Sael) → milieu de journée (marche). Le temps passé sous l'arbre (dialogue + totem + mort + deuil + départ de Sael) doit être compatible avec un soleil \"déjà haut\" à mi-journée. Plausible mais à vérifier. "
+        ],
+        "createdAt": 1788387688886,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "7xpefon3o",
+        "text": " P3 — \"Juste le blé, et le ciel, et elle dedans.\" : Une des meilleures phrases du chapitre. La rupture syntaxique finale (\"et elle dedans\") dit l'exposition, la petitesse et l'absence de protection en sept mots. Ne pas toucher. ",
+        "tags": [],
+        "line": 280,
+        "startOffset": 33512,
+        "endOffset": 33744,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"Juste le blé, et le ciel, et elle dedans.\" : Une des meilleures phrases du chapitre. La rupture syntaxique finale (\"et elle dedans\") dit l'exposition, la petitesse et l'absence de protection en sept mots. Ne pas toucher. "
+        ],
+        "createdAt": 1788387688652,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "0goqbqi8o",
+        "text": " P2 — \"les yeux quelque part entre ses pieds et le sol\" : Légèrement redondant (les pieds sont sur le sol). L'image est claire (regard dissocié, vers le bas) mais peut être simplifiée : \"les yeux fixés quelque part devant ses pieds\" ou \"les yeux sur ses pas\". ",
+        "tags": [],
+        "line": 286,
+        "startOffset": 34090,
+        "endOffset": 34354,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"les yeux quelque part entre ses pieds et le sol\" : Légèrement redondant (les pieds sont sur le sol). L'image est claire (regard dissocié, vers le bas) mais peut être simplifiée : \"les yeux fixés quelque part devant ses pieds\" ou \"les yeux sur ses pas\". "
+        ],
+        "createdAt": 1788387688230,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "xfqfp7wae",
+        "text": " P2 — SAEL DANS LA MARCHE : C'est l'unique description de Sael depuis sa capitulation, et la dernière avant l'arrivée des cavaliers. \"Pas de larmes. Plus rien, en fait, juste du mouvement presque dénué de vie.\" est juste psychologiquement. Mais il disparaît ensuite comme personnage. Une seule ligne supplémentaire — un geste, pas un mot — ancrerait davantage son personnage dans la marche sans alourdir la scène. ",
+        "tags": [],
+        "line": 288,
+        "startOffset": 34356,
+        "endOffset": 34774,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — SAEL DANS LA MARCHE : C'est l'unique description de Sael depuis sa capitulation, et la dernière avant l'arrivée des cavaliers. \"Pas de larmes. Plus rien, en fait, juste du mouvement presque dénué de vie.\" est juste psychologiquement. Mais il disparaît ensuite comme personnage. Une seule ligne supplémentaire — un geste, pas un mot — ancrerait davantage son personnage dans la marche sans alourdir la scène. "
+        ],
+        "createdAt": 1788387688496,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "pao5856b0",
+        "text": " P3 — GOURDE VIDE : Séquence en actions séquentielles sans commentaire. La gourde vide = plus d'eau. L'information arrive sans glose. Ne pas toucher. ",
+        "tags": [],
+        "line": 292,
+        "startOffset": 34961,
+        "endOffset": 35115,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — GOURDE VIDE : Séquence en actions séquentielles sans commentaire. La gourde vide = plus d'eau. L'information arrive sans glose. Ne pas toucher. "
+        ],
+        "createdAt": 1788387689101,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "30y43zqoc",
+        "text": " P3 — PENSÉE INTERROMPUE : La pensée sur les nomades coupée par le trébuchement de Sael est un procédé efficace et économique. Elle dit aussi l'état mental d'Elia : elle pense à l'avenir pour ne pas penser au présent. ",
+        "tags": [],
+        "line": 298,
+        "startOffset": 35330,
+        "endOffset": 35552,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — PENSÉE INTERROMPUE : La pensée sur les nomades coupée par le trébuchement de Sael est un procédé efficace et économique. Elle dit aussi l'état mental d'Elia : elle pense à l'avenir pour ne pas penser au présent. "
+        ],
+        "createdAt": 1788387688470,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "izartn4bf",
+        "text": " P2 — DÉSHYDRATATION ABSENTE : Elia et Sael marchent des heures sous le soleil sans eau (gourde vide). Seul signal physique : \"elle transpirait dans le cou.\" Pour des enfants dans cet état, la déshydratation serait plus présente (gorge sèche, lèvres qui collent, légère vision trouble). Une ligne de plus sur l'état corporel d'Elia renforcerait l'urgence de la situation et justifierait mieux la montée émotionnelle qui suit (les larmes qui reviennent = le corps aussi qui lâche). ",
+        "tags": [],
+        "line": 300,
+        "startOffset": 35554,
+        "endOffset": 36039,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — DÉSHYDRATATION ABSENTE : Elia et Sael marchent des heures sous le soleil sans eau (gourde vide). Seul signal physique : \"elle transpirait dans le cou.\" Pour des enfants dans cet état, la déshydratation serait plus présente (gorge sèche, lèvres qui collent, légère vision trouble). Une ligne de plus sur l'état corporel d'Elia renforcerait l'urgence de la situation et justifierait mieux la montée émotionnelle qui suit (les larmes qui reviennent = le corps aussi qui lâche). "
+        ],
+        "createdAt": 1788387688694,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "uk65lxfq2",
+        "text": " P3 — \"le blé qui se couchait sous les sabots\" : Détail concret et juste. Il localise les cavaliers par leur effet sur la plaine avant qu'on les voie vraiment. ",
+        "tags": [],
+        "line": 310,
+        "startOffset": 36755,
+        "endOffset": 36919,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — \"le blé qui se couchait sous les sabots\" : Détail concret et juste. Il localise les cavaliers par leur effet sur la plaine avant qu'on les voie vraiment. "
+        ],
+        "createdAt": 1788387688895,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "262drvycb",
+        "text": " P2 — MONTÉE ÉMOTIONNELLE D'ELIA : Ce relâchement émotionnel est psychologiquement juste (les larmes reviennent quand le danger immédiat passe). Mais le lecteur n'a pas eu de signe similaire dans toute la marche — Elia y est décrite comme purement fonctionnelle. Un micro-signal antérieur (une crispation, une hésitation d'une demi-seconde) rendrait cette montée plus organique plutôt que soudaine. ",
+        "tags": [],
+        "line": 316,
+        "startOffset": 37279,
+        "endOffset": 37682,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — MONTÉE ÉMOTIONNELLE D'ELIA : Ce relâchement émotionnel est psychologiquement juste (les larmes reviennent quand le danger immédiat passe). Mais le lecteur n'a pas eu de signe similaire dans toute la marche — Elia y est décrite comme purement fonctionnelle. Un micro-signal antérieur (une crispation, une hésitation d'une demi-seconde) rendrait cette montée plus organique plutôt que soudaine. "
+        ],
+        "createdAt": 1788387688419,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "9r9tzbezt",
+        "text": " P2 — \"La sensation passa, presque.\" : Le \"presque\" est légèrement auto-conscient dans sa formulation — il porte une distance narrative littéraire qui diffère légèrement du registre immédiat du reste de la scène. \"Elle ne passa pas tout à fait.\" est équivalent mais plus extérieur au personnage. Choix stylistique à peser selon le registre de focalisation voulu pour Elia. ",
+        "tags": [],
+        "line": 318,
+        "startOffset": 37684,
+        "endOffset": 38061,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — \"La sensation passa, presque.\" : Le \"presque\" est légèrement auto-conscient dans sa formulation — il porte une distance narrative littéraire qui diffère légèrement du registre immédiat du reste de la scène. \"Elle ne passa pas tout à fait.\" est équivalent mais plus extérieur au personnage. Choix stylistique à peser selon le registre de focalisation voulu pour Elia. "
+        ],
+        "createdAt": 1788387688824,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "usxo2pr53",
+        "text": " P1 — PHRASE INACHEVÉE : \"un bleu si profond qu'il semblait // \" — tronquée. À compléter avant toute relecture ou partage. ",
+        "tags": [],
+        "line": 324,
+        "startOffset": 38532,
+        "endOffset": 38659,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — PHRASE INACHEVÉE : \"un bleu si profond qu'il semblait // \" — tronquée. À compléter avant toute relecture ou partage. "
+        ],
+        "createdAt": 1788387688672,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "08sjksnuu",
+        "text": " P2 — SECOND EMPLOI DE \"VERMEIL\" : \"un rouge vermeil ardent\" — même adjectif que \"un filet vermeil\" plus haut (sang d'Eryan). Si le lien est intentionnel (symbolique : la couleur de la mort d'Eryan revient dans l'œil du premier étranger qui regarde les enfants), c'est un choix défendable. Sinon, différencier. ",
+        "tags": [],
+        "line": 326,
+        "startOffset": 38661,
+        "endOffset": 38976,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — SECOND EMPLOI DE \"VERMEIL\" : \"un rouge vermeil ardent\" — même adjectif que \"un filet vermeil\" plus haut (sang d'Eryan). Si le lien est intentionnel (symbolique : la couleur de la mort d'Eryan revient dans l'œil du premier étranger qui regarde les enfants), c'est un choix défendable. Sinon, différencier. "
+        ],
+        "createdAt": 1788387688801,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "71plfs2w7",
+        "text": " P2 — DESCRIPTION DU CAVALIER ET FOCALISATION D'ELIA : La description procède dans un ordre anatomique précis (oreilles → visage → yeux) avec une clarté analytique. Or Elia est une enfant épuisée, potentiellement déshydratée, en relâchement émotionnel. Sa perception devrait être plus fragmentée — elle attrape des détails dans le désordre, pas dans un inventaire ordonné de haut en bas. Envisager de briser la séquence ou de la justifier par la lenteur de son regard qui monte (\"elle leva lentement les yeux — les oreilles d'abord, allongées…\"). ",
+        "tags": [],
+        "line": 328,
+        "startOffset": 38978,
+        "endOffset": 39529,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P2 — DESCRIPTION DU CAVALIER ET FOCALISATION D'ELIA : La description procède dans un ordre anatomique précis (oreilles → visage → yeux) avec une clarté analytique. Or Elia est une enfant épuisée, potentiellement déshydratée, en relâchement émotionnel. Sa perception devrait être plus fragmentée — elle attrape des détails dans le désordre, pas dans un inventaire ordonné de haut en bas. Envisager de briser la séquence ou de la justifier par la lenteur de son regard qui monte (\"elle leva lentement les yeux — les oreilles d'abord, allongées…\"). "
+        ],
+        "createdAt": 1788387689118,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "qs5qnegmf",
+        "text": " P1 — FORMULATION FAUTIVE : \"Le bruit du vent souffla\" — un bruit ne \"souffle\" pas. C'est le vent qui souffle, le bruit qui résonne ou s'entend. → \"Le vent souffla un instant dans les cheveux ambrés d'Elia.\" ou \"Un souffle de vent déplaça les cheveux ambrés d'Elia.\" ",
+        "tags": [],
+        "line": 332,
+        "startOffset": 39595,
+        "endOffset": 39866,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P1 — FORMULATION FAUTIVE : \"Le bruit du vent souffla\" — un bruit ne \"souffle\" pas. C'est le vent qui souffle, le bruit qui résonne ou s'entend. → \"Le vent souffla un instant dans les cheveux ambrés d'Elia.\" ou \"Un souffle de vent déplaça les cheveux ambrés d'Elia.\" "
+        ],
+        "createdAt": 1788387688735,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mk1dew0lj",
+        "text": " P3 — PREMIER DÉTAIL PHYSIQUE D'ELIA : \"cheveux ambrés\" — c'est la première (et unique) mention physique d'Elia dans tout le roman, à la dernière page du chapitre qui lui donne son nom. Si c'est délibéré (on ne la \"voit\" pas vraiment avant qu'un regard extérieur se pose sur elle), c'est un choix fort et cohérent. Si c'est une omission, décider consciemment si un premier détail physique doit apparaître plus tôt dans les chapitres précédents. ",
+        "tags": [],
+        "line": 334,
+        "startOffset": 39868,
+        "endOffset": 40317,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — PREMIER DÉTAIL PHYSIQUE D'ELIA : \"cheveux ambrés\" — c'est la première (et unique) mention physique d'Elia dans tout le roman, à la dernière page du chapitre qui lui donne son nom. Si c'est délibéré (on ne la \"voit\" pas vraiment avant qu'un regard extérieur se pose sur elle), c'est un choix fort et cohérent. Si c'est une omission, décider consciemment si un premier détail physique doit apparaître plus tôt dans les chapitres précédents. "
+        ],
+        "createdAt": 1788387689008,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "9x2csv9yk",
+        "text": " P3 — DERNIÈRE LIGNE : Sobre, ouverte, ni menaçante ni rassurante. Le cavalier observe avant d'agir. Bonne fin d'acte — relance sans résoudre. ",
+        "tags": [],
+        "line": 338,
+        "startOffset": 40369,
+        "endOffset": 40516,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " P3 — DERNIÈRE LIGNE : Sobre, ouverte, ni menaçante ni rassurante. Le cavalier observe avant d'agir. Bonne fin d'acte — relance sans résoudre. "
+        ],
+        "createdAt": 1788387688509,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "4mqma60yl",
+        "text": " STRUCTURE GLOBALE — NOTES D'ENSEMBLE ",
+        "tags": [],
+        "line": 342,
+        "startOffset": 40523,
+        "endOffset": 40565,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE GLOBALE — NOTES D'ENSEMBLE "
+        ],
+        "createdAt": 1788387688663,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "auxfnyjrb",
+        "text": " STRUCTURE — ARC EN TROIS ACTES : (1) Marche de nuit [résistance physique d'Eryan, silence d'Elia, Sael qui se plaint] → (2) L'arbre [mort annoncée, dialogue, totem, mort d'Eryan, deuil] → (3) Marche dans la plaine [Elia prend le relais, cavaliers]. L'arc est solide. La transition (1)→(2) est soignée. La transition (2)→(3) est abrupte : \"Ils marchèrent.\" en trois mots. Ce n'est pas nécessairement un défaut (l'ellipse est cohérente avec le registre), mais c'est le seul endroit où le chapitre accélère sans préparation. ",
+        "tags": [],
+        "line": 344,
+        "startOffset": 40567,
+        "endOffset": 41094,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — ARC EN TROIS ACTES : (1) Marche de nuit [résistance physique d'Eryan, silence d'Elia, Sael qui se plaint] → (2) L'arbre [mort annoncée, dialogue, totem, mort d'Eryan, deuil] → (3) Marche dans la plaine [Elia prend le relais, cavaliers]. L'arc est solide. La transition (1)→(2) est soignée. La transition (2)→(3) est abrupte : \"Ils marchèrent.\" en trois mots. Ce n'est pas nécessairement un défaut (l'ellipse est cohérente avec le registre), mais c'est le seul endroit où le chapitre accélère sans préparation. "
+        ],
+        "createdAt": 1788387688707,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "u5kz4i8y2",
+        "text": " STRUCTURE — FOCALISATION : La focalisation glisse d'Eryan (acte 1) vers Elia (actes 2 et 3). Ce glissement est organique et bien géré. Pas de marqueur explicite du basculement, mais la transition est suffisamment progressive pour être lisible. Après la mort d'Eryan, la focalisation est entièrement sur Elia — sans retour. Ce choix est juste. ",
+        "tags": [],
+        "line": 346,
+        "startOffset": 41096,
+        "endOffset": 41444,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — FOCALISATION : La focalisation glisse d'Eryan (acte 1) vers Elia (actes 2 et 3). Ce glissement est organique et bien géré. Pas de marqueur explicite du basculement, mais la transition est suffisamment progressive pour être lisible. Après la mort d'Eryan, la focalisation est entièrement sur Elia — sans retour. Ce choix est juste. "
+        ],
+        "createdAt": 1788387688236,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "mzyxzta8e",
+        "text": " STRUCTURE — SAEL : Sael apparaît en trois temps : (1) enfant qui se plaint pendant la marche, (2) endormi pendant le dialogue central, (3) en deuil. Son effacement pendant la scène clé est un choix structurel valide (il dort), mais il rend Sael spectateur de sa propre tragédie. Dans la marche, il est réduit à des pas traînants et une gourde qu'on attrape. Il mérite une ligne supplémentaire dans la marche — pas une intériorité, juste un geste ou un regard — pour qu'il reste un personnage et pas seulement un poids qu'Elia tire derrière elle. ",
+        "tags": [],
+        "line": 348,
+        "startOffset": 41446,
+        "endOffset": 41997,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — SAEL : Sael apparaît en trois temps : (1) enfant qui se plaint pendant la marche, (2) endormi pendant le dialogue central, (3) en deuil. Son effacement pendant la scène clé est un choix structurel valide (il dort), mais il rend Sael spectateur de sa propre tragédie. Dans la marche, il est réduit à des pas traînants et une gourde qu'on attrape. Il mérite une ligne supplémentaire dans la marche — pas une intériorité, juste un geste ou un regard — pour qu'il reste un personnage et pas seulement un poids qu'Elia tire derrière elle. "
+        ],
+        "createdAt": 1788387688586,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "v8fsk3mjw",
+        "text": " STRUCTURE — THAELIAN ET FILIAMA : Thaelian est mort dans ch.4 avec \"Aë Filiama il vaelirana\" pour derniers mots. Dans ce chapitre, Elia pose une question sur Filiama. Nulle part Eryan ou Elia ne fait le lien entre la mort de Thaelian et Filiama. Ce n'est pas une erreur, mais une occasion manquée : si Eryan mentionnait implicitement Thaelian dans son explication du totem, la boucle entre les deux chapitres se refermerait plus proprement. ",
+        "tags": [],
+        "line": 350,
+        "startOffset": 41999,
+        "endOffset": 42445,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — THAELIAN ET FILIAMA : Thaelian est mort dans ch.4 avec \"Aë Filiama il vaelirana\" pour derniers mots. Dans ce chapitre, Elia pose une question sur Filiama. Nulle part Eryan ou Elia ne fait le lien entre la mort de Thaelian et Filiama. Ce n'est pas une erreur, mais une occasion manquée : si Eryan mentionnait implicitement Thaelian dans son explication du totem, la boucle entre les deux chapitres se refermerait plus proprement. "
+        ],
+        "createdAt": 1788387688139,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "roku9t3pu",
+        "text": " STRUCTURE — LORE TOTEM : Le chapitre introduit une nuance sur la fonction du totem. Dans ch.2, le totem de Thaelian pour Mael sert à guider l'âme du mort. Ici, Eryan dit \"avec ça, toi et Sael, vous ne pourrez jamais vous perdre\" — le totem passe d'un objet funéraire (guidage des morts) à un objet de protection pour les vivants. Cette extension de la fonction est-elle canonique ou est-elle une variation propre à Eryan dans son état d'agonie ? À clarifier selon l'intention — l'ambiguïté est belle mais doit être consciente. ",
+        "tags": [],
+        "line": 352,
+        "startOffset": 42447,
+        "endOffset": 42979,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " STRUCTURE — LORE TOTEM : Le chapitre introduit une nuance sur la fonction du totem. Dans ch.2, le totem de Thaelian pour Mael sert à guider l'âme du mort. Ici, Eryan dit \"avec ça, toi et Sael, vous ne pourrez jamais vous perdre\" — le totem passe d'un objet funéraire (guidage des morts) à un objet de protection pour les vivants. Cette extension de la fonction est-elle canonique ou est-elle une variation propre à Eryan dans son état d'agonie ? À clarifier selon l'intention — l'ambiguïté est belle mais doit être consciente. "
+        ],
+        "createdAt": 1788387688587,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "xbdvyv9me",
+        "text": " FOND — ERYAN : Sa mort est traitée avec la sobriété qu'il mérite. Ce qui manque peut-être : une pensée finale — pas un discours, un fragment d'Eryan-père avant l'Eryan-guide. Ses derniers mots sont une demande fonctionnelle à Elia et un appel confus à \"Sael\". Son identité de père (pas seulement de chef de groupe) pourrait être davantage soulignée dans les instants qui précèdent immédiatement sa mort. Pas un monologue — un geste, un regard vers Sael endormi. ",
+        "tags": [],
+        "line": 354,
+        "startOffset": 42981,
+        "endOffset": 43448,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " FOND — ERYAN : Sa mort est traitée avec la sobriété qu'il mérite. Ce qui manque peut-être : une pensée finale — pas un discours, un fragment d'Eryan-père avant l'Eryan-guide. Ses derniers mots sont une demande fonctionnelle à Elia et un appel confus à \"Sael\". Son identité de père (pas seulement de chef de groupe) pourrait être davantage soulignée dans les instants qui précèdent immédiatement sa mort. Pas un monologue — un geste, un regard vers Sael endormi. "
+        ],
+        "createdAt": 1788387689121,
+        "isNativeComment": true,
+        "type": "comment"
+      },
+      {
+        "id": "zo2mj6fhg",
+        "text": " FORME — ERREURS À CORRIGER (RÉCAPITULATIF P1) : (1) \"tombea\" → \"tomba\" ; (2) \"un nouvelle fois\" → \"une nouvelle fois\" ; (3) \"la rosé du matin\" → \"la rosée du matin\" ; (4) \"se deplaça\" → \"se déplaça\" ; (5) \"l'avait fait sursauté\" → \"l'avait fait sursauter\" ; (6) \"Elia du reprendre\" → \"dut\" ; (7) \"suivi d'une longue expiration\" → \"suivie\" ; (8) \"Et tes yeux ? tu as pleuré ?\" → \"Tu\" ; (9) point final après guillemet fermant (plusieurs occurrences) ; (10) \"Qu.. Qu'est-ce\" → \"Qu… Qu'est-ce\" ; (11) \"Le bruit du vent souffla\" → reformuler ; (12) phrase inachevée du cavalier (\"qu'il semblait //\"). ",
+        "tags": [],
+        "line": 356,
+        "startOffset": 43450,
+        "endOffset": 44052,
+        "filePath": "02_Romans/Exode/Le monde de Lamia - Exodius/Chapters/Chapitre 5.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          " FORME — ERREURS À CORRIGER (RÉCAPITULATIF P1) : (1) \"tombea\" → \"tomba\" ; (2) \"un nouvelle fois\" → \"une nouvelle fois\" ; (3) \"la rosé du matin\" → \"la rosée du matin\" ; (4) \"se deplaça\" → \"se déplaça\" ; (5) \"l'avait fait sursauté\" → \"l'avait fait sursauter\" ; (6) \"Elia du reprendre\" → \"dut\" ; (7) \"suivi d'une longue expiration\" → \"suivie\" ; (8) \"Et tes yeux ? tu as pleuré ?\" → \"Tu\" ; (9) point final après guillemet fermant (plusieurs occurrences) ; (10) \"Qu.. Qu'est-ce\" → \"Qu… Qu'est-ce\" ; (11) \"Le bruit du vent souffla\" → reformuler ; (12) phrase inachevée du cavalier (\"qu'il semblait //\"). "
+        ],
+        "createdAt": 1788387688590,
+        "isNativeComment": true,
+        "type": "comment"
+      }
+    ]
+  },
+  "collections": {},
+  "groupingMode": "none",
+  "taskSecondaryGroupingMode": "none",
+  "sortMode": "none",
+  "tabSettings": {},
+  "showFilenames": true,
+  "showTimestamps": true,
+  "showHighlightActions": true,
+  "showToolbar": true,
+  "autoToggleFold": false,
+  "useInlineFootnotes": false,
+  "selectTextOnCommentClick": false,
+  "removeCommentsWithHighlight": false,
+  "excludeExcalidraw": true,
+  "excludedFiles": [],
+  "fileFilters": [],
+  "fileFilterMode": "exclude",
+  "dateFormat": "YYYY-MM-DD HH:mm",
+  "minimumCharacterCount": 0,
+  "highlightFontSize": 11,
+  "detailsFontSize": 11,
+  "commentFontSize": 11,
+  "highlightFontWeight": 400,
+  "taskFontWeight": 400,
+  "detectHtmlComments": false,
+  "detectAdjacentNativeComments": true,
+  "customPatterns": [],
+  "customColors": {
+    "yellow": "#ffd700",
+    "red": "#ff6b6b",
+    "teal": "#4ecdc4",
+    "blue": "#45b7d1",
+    "green": "#96ceb4"
+  },
+  "customColorNames": {
+    "yellow": "",
+    "red": "",
+    "teal": "",
+    "blue": "",
+    "green": ""
+  },
+  "showCurrentNoteTab": true,
+  "showCurrentFolderTab": false,
+  "showAllNotesTab": true,
+  "showCollectionsTab": true,
+  "showTasksTab": false,
+  "showCompletedTasks": true,
+  "showTaskContext": true,
+  "taskDateFormat": "YYYY-MM-DD",
+  "showCurrentNoteTasksSection": true,
+  "showOnlyCurrentNoteTasks": false,
+  "hideTasksPluginMetadata": true,
+  "collapsedGroups": [],
+  "displayModes": [],
+  "currentDisplayModeId": null,
+  "maxAutomaticBackups": 20
+}
