@@ -1,43 +1,63 @@
-# Obsidian — état d'interface : change à chaque clic, aucun intérêt versionné
+# =====================================================================
+# Vault Lamia — synchronisé entre plusieurs PC via Git.
+# Principe : on versionne le contenu + la config partagée (plugins,
+# réglages, skills). On ignore l'état propre à chaque machine, les
+# secrets et les fichiers générés.
+# =====================================================================
+
+# --- Obsidian : état d'interface propre à chaque PC (change à chaque clic)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache
 
-# Corbeille Obsidian
+# --- Obsidian : corbeille
 .trash/
 
-# SÉCURITÉ — la clé API du Local REST API vit dans ce fichier.
-# Indispensable si tu pousses un jour vers un remote.
+# --- SÉCURITÉ : clé API + certificats du plugin Local REST API.
+# Chaque PC a sa propre clé ; exporter OBSIDIAN_API_KEY localement (voir .mcp.json).
 .obsidian/plugins/obsidian-local-rest-api/data.json
 
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-memo_git
+# --- Obsidian Git : script régénéré automatiquement par le plugin sur chaque PC
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
 
-
-
-# Ignore Smart Environment folder
-.smart-env
-
-# Claude Code — settings locaux à la machine, jamais versionnés
+# --- Claude Code : réglages personnels propres à chaque PC
+# (.claude/settings.json, partagé, reste versionné)
 .claude/settings.local.json
 
-# Claudian — historique de chats (images base64, bruit) et docs générées par le plugin
+# --- Claudian : historique de conversations, propre à chaque PC
+# (les transcriptions vivent dans ~/.claude/projects, hors vault : inutile de les synchroniser)
 .claudian/sessions/
 .claudian/widget-guide/
 
-# Sauvegardes de plugins
+# --- Skill detecter-liens-morts : fichiers de travail régénérés à chaque exécution
+.claude/skills/detecter-liens-morts/dump/
+.claude/skills/detecter-liens-morts/all_paths.json
+.claude/skills/detecter-liens-morts/aliases.json
+.claude/skills/detecter-liens-morts/index_text.txt
+.claude/skills/detecter-liens-morts/report.json
+.claude/skills/detecter-liens-morts/chantier.md
+
+# --- Python
+__pycache__/
+*.pyc
+
+# --- Plugins : logs et index locaux
+.charted-roots/
+.smart-env
+
+# --- sidebar-highlights : index recalculé par chaque PC (identifiants aléatoires,
+# conflit garanti à chaque synchro) et ses sauvegardes automatiques
+.obsidian/plugins/sidebar-highlights/data.json
+.obsidian/plugins/sidebar-highlights/backups/
+
+# --- Sauvegardes manuelles
+/.obsidian.zip
 *.bak
 
-# Archive de sauvegarde de .obsidian (redondante avec le dossier versionné)
-/.obsidian.zip
+# --- OS
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Skill detecter-liens-morts — entrées/sorties régénérées à chaque scan
-/.claude/skills/detecter-liens-morts/dump/
-/.claude/skills/detecter-liens-morts/aliases.json
-/.claude/skills/detecter-liens-morts/all_paths.json
-/.claude/skills/detecter-liens-morts/chantier.md
-/.claude/skills/detecter-liens-morts/index_text.txt
-/.claude/skills/detecter-liens-morts/report.json
+# --- Divers
+memo_git

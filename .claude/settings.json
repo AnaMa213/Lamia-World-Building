@@ -1,5 +1,6 @@
 {
 	"enabledPlugins": {
 		"obsidian@obsidian-skills": true
-	}	
+	},
+	"enabledMcpjsonServers": ["obsidian"]
 }
