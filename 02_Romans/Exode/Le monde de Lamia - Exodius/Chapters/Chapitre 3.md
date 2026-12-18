@@ -5,7 +5,7 @@ binder-status: draft
 word-count-goal: 2500
 word-count: 2263
 created: 2026-08-22
-modified: 2026-09-05
+modified: 2026-09-07
 tags:
   - writing-studio
 ---

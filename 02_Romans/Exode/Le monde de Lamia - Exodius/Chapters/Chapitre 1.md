@@ -3,9 +3,9 @@ binder-type: chapter
 binder-order: 10
 binder-status: draft
 word-count-goal: 3000
-word-count: 3033
+word-count: 3034
 created: 2026-08-22
-modified: 2026-09-04
+modified: 2026-09-07
 tags:
   - writing-studio
 ---
@@ -15,7 +15,6 @@ tags:
 Son fils ne s'accrochait plus à lui.
 
 Il resserra instinctivement l'enfant contre lui. Il ne savait plus depuis combien de temps ils couraient. Les fougères se succédèrent devant lui, toujours plus hautes, accrochant ses jambes et ses vêtements tandis qu'à sa droite un ruisseau dévalait entre les pierres.
-
 Puis les oiseaux recommencèrent à chanter. Quelques piaillements seulement, timides, dispersés dans les feuillages. Eryan ralentit. Il attendit encore un peu avant de s'autoriser à s'arrêter.
 
 Un immense hêtre se dressait devant lui, assez large pour lui offrir un appui et assez isolé pour dégager une petite ouverture entre les arbres. Eryan y colla son dos, les jambes tremblantes, et se retourna.
@@ -24,7 +23,7 @@ Derrière lui, quatre personnes, puis une cinquième, émergèrent des fougères
 
 Eryan les compta une seconde fois. Son regard trouva enfin Thaelian, le vieil Elfe, habillé d'une longue toge qui n'avait plus grand-chose de blanc. Elle pendait en lambeaux autour de ses jambes, et plusieurs anciennes reprises avaient éclaté pendant la fuite. Lui-même semblait à peine capable de rester debout. Mais il était là. Eryan inspira avant de ravaler sa salive.
 
-— Tout le monde va bien ? Je crois… qu'on les a semés.
+« Tout le monde va bien ? Je crois… qu'on les a semés. »
 
 Quelques grognements lui répondirent. Une voix souffla quelque chose d'incompréhensible. Une autre se contenta d'un signe de tête. Plus loin, Thaer avait posé la main dans le dos de Lidea — aucun des deux ne regardait dans sa direction. Le vieux prêtre croisa son regard et acquiesça brièvement tandis qu'une petite tête apparut derrière son épaule. Une fillette était agrippée à ses épaules, les yeux rouges et gonflés. Elle renifla, essuya d'un geste maladroit le dessous de son nez contre l'épaule du vieillard, puis disparut de nouveau derrière lui.
 
