@@ -1,23 +1,56 @@
-# Obsidian — état d'interface : change à chaque clic, aucun intérêt versionné
+# =====================================================================
+# Vault Lamia — synchronisé entre plusieurs PC via Git.
+# Principe : on versionne le contenu + la config partagée (plugins,
+# réglages, skills). On ignore l'état propre à chaque machine, les
+# secrets et les fichiers générés.
+# =====================================================================
+
+# --- Obsidian : état d'interface propre à chaque PC (change à chaque clic)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache
 
-# Corbeille Obsidian
+# --- Obsidian : corbeille
 .trash/
 
-# SÉCURITÉ — la clé API du Local REST API vit dans ce fichier.
-# Indispensable si tu pousses un jour vers un remote.
+# --- SÉCURITÉ : clé API + certificats du plugin Local REST API.
+# Chaque PC a sa propre clé ; exporter OBSIDIAN_API_KEY localement (voir .mcp.json).
 .obsidian/plugins/obsidian-local-rest-api/data.json
 
-# OS
+# --- Obsidian Git : script régénéré automatiquement par le plugin sur chaque PC
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+
+# --- Claude Code : réglages personnels propres à chaque PC
+# (.claude/settings.json, partagé, reste versionné)
+.claude/settings.local.json
+
+# --- Claudian : historique de conversations, propre à chaque PC
+# (les transcriptions vivent dans ~/.claude/projects, hors vault : inutile de les synchroniser)
+.claudian/sessions/
+
+# --- Skill detecter-liens-morts : fichiers de travail régénérés à chaque exécution
+.claude/skills/detecter-liens-morts/dump/
+.claude/skills/detecter-liens-morts/all_paths.json
+.claude/skills/detecter-liens-morts/aliases.json
+.claude/skills/detecter-liens-morts/index_text.txt
+.claude/skills/detecter-liens-morts/report.json
+.claude/skills/detecter-liens-morts/chantier.md
+
+# --- Python
+__pycache__/
+*.pyc
+
+# --- Plugins : logs et index locaux
+.charted-roots/
+.smart-env
+
+# --- Sauvegardes manuelles
+/.obsidian.zip
+
+# --- OS
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# --- Divers
 memo_git
-data.json
-
-
-
-# Ignore Smart Environment folder
-.smart-env
