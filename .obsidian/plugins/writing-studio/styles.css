@@ -437,6 +437,42 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
   background: var(--background-modifier-hover);
 }
 
+/* Words against the sprint's word count goal — marked once the goal is reached */
+.ws-sprint-wc.is-goal-reached {
+  font-weight: 600;
+}
+
+.ws-sprint-wc.is-goal-reached::after {
+  content: ' ✓';
+}
+
+/* Finished state — the time limit ran out; the summary waits for a click */
+.ws-sprint-finished {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-normal);
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.ws-sprint-view,
+.ws-sprint-close {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 5px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--text-normal);
+  white-space: nowrap;
+  transition: background 0.1s;
+}
+
+.ws-sprint-view:hover,
+.ws-sprint-close:hover {
+  background: var(--background-modifier-hover);
+}
+
 /* ── Inline Goal Banner ─────────────────────────────────────────── */
 .ws-inline-goal-banner {
   display: flex;
@@ -775,14 +811,6 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
 }
 
 /* ── WordPress Settings ─────────────────────────────────────────── */
-.ws-wp-site-config {
-  padding: 16px;
-  margin-bottom: 16px;
-  background: var(--background-secondary);
-  border: 1px solid var(--background-modifier-border);
-  border-radius: 8px;
-}
-
 .ws-wp-test-status {
   padding: 6px 10px;
   border-radius: 4px;
@@ -794,55 +822,37 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
   color: var(--text-muted);
 }
 
+/* Theme tokens, not fixed hex: the old #10b981 green read at 2.5:1 on a
+   light background (UX pass, 4.0.0) */
 .ws-wp-test-ok {
-  background: rgba(16, 185, 129, 0.1);
-  color: #10b981;
-  border: 1px solid #10b981;
+  background: rgba(var(--color-green-rgb), 0.1);
+  color: var(--text-success);
+  border: 1px solid var(--color-green);
 }
 
 .ws-wp-test-err {
-  background: rgba(239, 68, 68, 0.1);
-  color: #ef4444;
-  border: 1px solid #ef4444;
-}
-
-/* ── Settings Tab Bar ───────────────────────────────────────────── */
-.ws-settings {
-  padding-bottom: 40px;
-}
-
-.ws-settings-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-  margin-bottom: 20px;
-  border-bottom: 1px solid var(--background-modifier-border);
-  padding-bottom: 10px;
-}
-
-.ws-settings-tab {
-  background: none;
-  border: 1px solid var(--background-modifier-border);
-  border-radius: 4px;
-  padding: 5px 14px;
-  font-size: 13px;
-  cursor: pointer;
-  color: var(--text-muted);
-  transition: all 0.1s;
-}
-
-.ws-settings-tab:hover {
-  background: var(--background-modifier-hover);
-  color: var(--text-normal);
-}
-
-.ws-settings-tab.is-active {
-  background: var(--ws-accent);
-  color: var(--text-on-accent);
-  border-color: var(--ws-accent);
+  background: rgba(var(--color-red-rgb), 0.1);
+  color: var(--text-error);
+  border: 1px solid var(--color-red);
 }
 
 /* ── Project Modal ──────────────────────────────────────────────── */
+/* Live hint under the title field: what saving will do to the project
+   folder. Empty when the title maps to the current folder unchanged. */
+.ws-project-folder-hint {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin: -6px 0 12px;
+}
+
+.ws-project-folder-hint:empty {
+  display: none;
+}
+
+.ws-project-folder-hint p {
+  margin: 0 0 4px;
+}
+
 .ws-template-preview {
   background: var(--background-secondary);
   border: 1px solid var(--background-modifier-border);
@@ -876,8 +886,8 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
 }
 
 .ws-publish-existing-notice {
-  background: rgba(245, 158, 11, 0.1);
-  border: 1px solid rgba(245, 158, 11, 0.4);
+  background: rgba(var(--color-orange-rgb), 0.1);
+  border: 1px solid rgba(var(--color-orange-rgb), 0.4);
   border-radius: 6px;
   padding: 12px 16px;
   margin: 12px 0;
@@ -1042,6 +1052,76 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
   color: var(--text-faint);
 }
 
+/* Deadline pacing line under the progress bar (item 5) */
+.ws-launcher-deadline {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 8px 0 2px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.ws-launcher-deadline-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--text-faint);
+}
+
+.ws-launcher-deadline-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ws-launcher-deadline-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ws-launcher-deadline-pace {
+  color: var(--text-normal);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.ws-launcher-deadline-overdue {
+  color: var(--text-error);
+}
+
+/* Project dialog: deadline date input and writing-day toggles */
+.ws-project-modal input.ws-project-deadline {
+  color-scheme: light dark;
+}
+
+.ws-writing-days {
+  display: flex;
+  gap: 4px;
+}
+
+.ws-writing-day {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: var(--radius-s);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--background-modifier-form-field);
+  box-shadow: none;
+}
+
+.ws-writing-day.is-active {
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+}
+
+.ws-writing-day:hover {
+  box-shadow: 0 0 0 1px var(--interactive-accent) inset;
+}
+
 /* Mode selector */
 .ws-launcher-mode-btns {
   display: flex;
@@ -1197,9 +1277,9 @@ body.writing-studio-typography .markdown-reading-view .markdown-preview-section 
 }
 
 .ws-launcher-stop-btn {
-  background: rgba(239, 68, 68, 0.1);
-  border-color: rgba(239, 68, 68, 0.4);
-  color: #ef4444;
+  background: rgba(var(--color-red-rgb), 0.1);
+  border-color: rgba(var(--color-red-rgb), 0.4);
+  color: var(--text-error);
 }
 
 /* Sprint card */
@@ -2011,7 +2091,6 @@ body .ws-launcher select {
    up the light fill. Dark mode keeps its theme-adaptive accent unchanged. */
 
 /* (a) Obsidian set to Light, or System resolving to light */
-.theme-light .ws-settings-tab.is-active,
 .theme-light .ws-launcher-mode-btn.is-active,
 .theme-light .ws-launcher-toggle.is-on,
 .theme-light .ws-launcher-action-btn.mod-cta,
@@ -2030,7 +2109,6 @@ body .ws-launcher select {
 
 /* (b) Fallback: OS in light mode, used only if the body theme class is absent */
 @media (prefers-color-scheme: light) {
-  .ws-settings-tab.is-active,
   .ws-launcher-mode-btn.is-active,
   .ws-launcher-toggle.is-on,
   .ws-launcher-action-btn.mod-cta,
@@ -2050,7 +2128,6 @@ body .ws-launcher select {
 
 /* (c) Dark mode: unchanged appearance, re-asserted so it always outranks the
    prefers-color-scheme:light fallback above (e.g. dark Obsidian on a light OS) */
-.theme-dark .ws-settings-tab.is-active,
 .theme-dark .ws-launcher-mode-btn.is-active,
 .theme-dark .ws-launcher-toggle.is-on,
 .theme-dark .ws-launcher-action-btn.mod-cta,
@@ -2152,7 +2229,8 @@ body .ws-launcher select {
 
 /* Count-badge toggle: active = accent border + text on a normal background,
    so it stays readable under any theme accent (see light-theme fix above) */
-.ws-fsb-counts-btn.is-active {
+.ws-fsb-counts-btn.is-active,
+.ws-fsb-synopses-btn.is-active {
   border-color: var(--interactive-accent);
   color: var(--text-accent);
 }
@@ -2204,4 +2282,667 @@ body .ws-launcher select {
   border-bottom-color: var(--interactive-accent);
   color: var(--text-normal);
   background: var(--background-secondary);
+}
+
+/* ── Synopsis (binder second line + edit dialog) ─────────────────── */
+
+/* A document row showing its synopsis: title above, synopsis below, the
+   toggle glyph aligned with the title line */
+.ws-fsb-row.ws-fsb-two-line {
+  align-items: flex-start;
+}
+
+.ws-fsb-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ws-fsb-text > .ws-fsb-title {
+  flex: none;
+}
+
+.ws-fsb-synopsis {
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--text-muted);
+  margin-top: 1px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ws-synopsis-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ws-synopsis-input {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 72px;
+  font-family: inherit;
+  font-size: var(--font-ui-medium);
+  line-height: 1.45;
+}
+
+.ws-synopsis-hint {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+/* ── Outline view ──────────────────────────────────────────────────── */
+
+.ws-outline-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.ws-outline-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  flex-shrink: 0;
+}
+
+.ws-outline-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  font-size: var(--font-ui-medium);
+}
+
+.ws-outline-heading-icon {
+  display: flex;
+  color: var(--ws-accent);
+}
+
+.ws-outline-heading-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ws-outline-heading-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ws-outline-filter {
+  max-width: 180px;
+}
+
+.ws-outline-copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: none;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-normal);
+}
+
+.ws-outline-copy-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.ws-outline-btn-icon {
+  display: flex;
+}
+
+.ws-outline-btn-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.ws-outline-empty {
+  padding: 2rem 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* First-time guidance, shown only while no section has a synopsis */
+.ws-outline-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 12px 16px 0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  border-left: 3px solid var(--ws-accent);
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.45;
+  flex-shrink: 0;
+}
+
+.ws-outline-intro-icon {
+  display: flex;
+  flex-shrink: 0;
+  color: var(--ws-accent);
+  padding-top: 1px;
+}
+
+.ws-outline-intro-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ws-outline-table-wrap {
+  flex: 1;
+  overflow: auto;
+  padding: 12px 16px 24px;
+}
+
+.ws-outline-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  table-layout: fixed;
+}
+
+.ws-outline-table th,
+.ws-outline-table td {
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.ws-outline-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: var(--background-primary);
+  border-bottom: 2px solid var(--background-modifier-border);
+}
+
+.ws-outline-col-section  { width: 26%; }
+.ws-outline-col-synopsis { width: auto; }
+.ws-outline-col-status   { width: 128px; }
+.ws-outline-col-num      { width: 76px; text-align: right; }
+.ws-outline-col-progress { width: 128px; }
+
+.ws-outline-table td.ws-outline-col-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ws-outline-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Status stripe on the section cell's left edge — the binder's signal, here */
+.ws-outline-has-status > td.ws-outline-col-section {
+  box-shadow: inset 3px 0 0 var(--ws-status-color);
+}
+
+.ws-outline-dimmed > td {
+  opacity: 0.55;
+}
+
+.ws-outline-section-cell {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding-left: var(--ws-outline-depth, 0px);
+  line-height: 1.5;
+}
+
+.ws-outline-folder .ws-outline-section-cell {
+  cursor: pointer;
+  user-select: none;
+}
+
+.ws-outline-chevron {
+  display: flex;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.ws-outline-chevron svg {
+  width: 14px;
+  height: 14px;
+}
+
+.ws-outline-folder-title {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ws-outline-folder > td {
+  background: var(--background-secondary);
+}
+
+.ws-outline-doc-title {
+  color: var(--text-normal);
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ws-outline-doc-title:hover {
+  color: var(--ws-accent);
+  text-decoration: underline;
+}
+
+/* In-place synopsis: looks like text until focused, grows with its content */
+.ws-outline-synopsis {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 1.5em;
+  padding: 2px 6px;
+  margin: 0;
+  resize: none;
+  overflow: hidden;
+  field-sizing: content;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-normal);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.ws-outline-synopsis::placeholder {
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+.ws-outline-row:hover .ws-outline-synopsis {
+  border-color: var(--background-modifier-border);
+}
+
+.ws-outline-synopsis:focus {
+  background: var(--background-primary);
+  border-color: var(--interactive-accent);
+  box-shadow: none;
+  outline: none;
+}
+
+.ws-outline-status {
+  width: 100%;
+  font-size: 12px;
+}
+
+.ws-outline-status.ws-outline-status-set {
+  border-left: 3px solid var(--ws-status-color, var(--text-muted));
+}
+
+.ws-outline-goal {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2px 4px;
+  font-size: 12px;
+  text-align: right;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 3px;
+  color: var(--text-normal);
+}
+
+.ws-outline-progress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ws-outline-progress .ws-progress-wrap {
+  flex: 1;
+}
+
+.ws-outline-progress .ws-progress-pct {
+  flex-shrink: 0;
+  min-width: 34px;
+  text-align: right;
+  font-size: 11px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ws-progress-bar-done {
+  background: var(--color-green);
+}
+
+.ws-outline-total > td {
+  font-weight: 700;
+  background: var(--background-secondary);
+  border-bottom: none;
+}
+
+.ws-outline-footnote {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Project card: binder and outline buttons side by side */
+.ws-launcher-project-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.ws-launcher-project-btns .ws-launcher-action-btn {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ws-launcher-btn-icon {
+  display: flex;
+  flex-shrink: 0;
+  color: var(--ws-accent);
+}
+
+.ws-launcher-btn-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* ─── Citations: export dialog summary ─────────────────────────────────── */
+.ws-export-citations {
+  margin: 4px 0 12px;
+  padding: 8px 12px;
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+.ws-export-citations-label {
+  font-weight: var(--font-semibold);
+  color: var(--text-normal);
+  margin-right: 8px;
+}
+.ws-export-citations-warning {
+  margin-top: 4px;
+  color: var(--text-warning);
+}
+
+/* ─── Citations: insert-citation picker ────────────────────────────────── */
+.ws-cite-modal h2 { margin-bottom: 8px; }
+.ws-cite-search {
+  position: relative;
+  margin-bottom: 8px;
+}
+.ws-cite-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  display: flex;
+}
+.ws-cite-search-icon svg { width: 16px; height: 16px; }
+/* Specificity matters: Obsidian's own modal input rule outranks a lone
+   class, and the magnifier then sits on the placeholder (UX pass, 4.0.0) */
+.ws-cite-modal input.ws-cite-search-input {
+  width: 100%;
+  padding-left: 32px;
+}
+.ws-cite-list {
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  margin-bottom: 12px;
+}
+.ws-cite-row {
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+.ws-cite-row:last-child { border-bottom: none; }
+.ws-cite-row.is-selected {
+  background: var(--background-modifier-hover);
+}
+.ws-cite-row-head {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  font-size: var(--font-ui-small);
+}
+.ws-cite-author { font-weight: var(--font-semibold); }
+.ws-cite-year { color: var(--text-muted); }
+.ws-cite-key {
+  margin-left: auto;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+}
+.ws-cite-title {
+  margin-top: 2px;
+  color: var(--text-normal);
+}
+.ws-cite-empty {
+  padding: 16px 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+.ws-cite-empty p { margin: 0 0 6px; }
+.ws-cite-hint {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+}
+.ws-cite-page-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.ws-cite-page-input { width: 120px; }
+
+/* ─── Citations: add-source form ───────────────────────────────────────── */
+.modal.ws-source-dialog {
+  width: 640px;
+  max-width: 92vw;
+}
+.ws-source-intro {
+  margin: 0 0 12px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+.ws-source-modal .ws-source-wide { width: 300px; max-width: 100%; }
+.ws-source-modal .ws-source-narrow { width: 120px; }
+.ws-source-modal .ws-source-authors { width: 300px; max-width: 100%; }
+.ws-source-modal .ws-source-key { width: 200px; font-family: var(--font-monospace); }
+.ws-source-modal .setting-item-control { flex-wrap: wrap; }
+
+/* ─── Citations: binder drawer add-source button ───────────────────────── */
+/* Sits on the drawer tab bar as a third item, labeled, so a writer looking
+   for sources finds it without hunting for an icon */
+.ws-fsb-drawer-add {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 12px;
+  color: var(--text-accent);
+  cursor: pointer;
+}
+.ws-fsb-drawer-add:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-accent-hover);
+}
+.ws-fsb-drawer-add-icon { display: flex; }
+.ws-fsb-drawer-add-icon svg { width: 15px; height: 15px; }
+.ws-fsb-drawer-add-label { white-space: nowrap; }
+
+/* ─── Split section prompt ─────────────────────────────────────────────── */
+.ws-title-prompt-hint {
+  margin: 8px 0 0;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+/* ─── Merge sections dialog ────────────────────────────────────────────── */
+.ws-merge-modal .setting-item { border-top: none; padding-top: 4px; }
+.ws-merge-hint {
+  margin: 4px 0 0;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+/* ─── Find and replace in project ──────────────────────────────────────── */
+.modal.ws-find-dialog {
+  width: 680px;
+  max-width: 94vw;
+}
+.ws-find-fields {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 12px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.ws-find-row { display: contents; }
+.ws-find-row label { color: var(--text-muted); font-size: var(--font-ui-small); }
+.ws-find-input { width: 100%; }
+.ws-find-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-bottom: 10px;
+  font-size: var(--font-ui-small);
+}
+.ws-find-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.ws-find-summary {
+  margin: 0 0 6px;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+.ws-find-results {
+  max-height: 46vh;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  margin-bottom: 12px;
+  min-height: 48px;
+}
+.ws-find-group { border-bottom: 1px solid var(--background-modifier-border); }
+.ws-find-group:last-child { border-bottom: none; }
+.ws-find-group-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: var(--background-secondary);
+  position: sticky;
+  top: 0;
+}
+.ws-find-chevron {
+  display: flex;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.ws-find-chevron svg { width: 14px; height: 14px; }
+.ws-find-group-title {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0 2px;
+  height: auto;
+  font-weight: var(--font-semibold);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+.ws-find-group-title:hover { color: var(--text-accent); text-decoration: underline; }
+.ws-find-tag {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 0 5px;
+}
+.ws-find-count {
+  margin-left: auto;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+}
+.ws-find-match {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 4px 10px 4px 30px;
+  cursor: pointer;
+  font-size: var(--font-ui-small);
+}
+.ws-find-match:hover { background: var(--background-modifier-hover); }
+.ws-find-snippet {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--text-muted);
+}
+.ws-find-hit {
+  color: var(--text-normal);
+  background: var(--text-highlight-bg);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+.ws-find-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.ws-find-close { margin-left: auto; }
+
+/* ─── Rename citation key ──────────────────────────────────────────────── */
+.ws-rename-key-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 14px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.ws-rename-key-label { color: var(--text-muted); font-size: var(--font-ui-small); }
+.ws-rename-key-mono { font-family: var(--font-monospace); }
+.ws-rename-key-input { width: 100%; font-family: var(--font-monospace); }
+.ws-rename-key-usage {
+  margin: 0 0 4px;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
 }
