@@ -21,3 +21,24 @@ data.json
 
 # Ignore Smart Environment folder
 .smart-env
+
+# Claude Code — settings locaux à la machine, jamais versionnés
+.claude/settings.local.json
+
+# Claudian — historique de chats (images base64, bruit) et docs générées par le plugin
+.claudian/sessions/
+.claudian/widget-guide/
+
+# Sauvegardes de plugins
+*.bak
+
+# Archive de sauvegarde de .obsidian (redondante avec le dossier versionné)
+/.obsidian.zip
+
+# Skill detecter-liens-morts — entrées/sorties régénérées à chaque scan
+/.claude/skills/detecter-liens-morts/dump/
+/.claude/skills/detecter-liens-morts/aliases.json
+/.claude/skills/detecter-liens-morts/all_paths.json
+/.claude/skills/detecter-liens-morts/chantier.md
+/.claude/skills/detecter-liens-morts/index_text.txt
+/.claude/skills/detecter-liens-morts/report.json
