@@ -2,7 +2,7 @@
   "userName": "Key",
   "permissionMode": "yolo",
   "model": "sonnet",
-  "effortLevel": "xhigh",
+  "effortLevel": "high",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "fr",
@@ -167,14 +167,14 @@
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
     "providerId": "claude",
-    "model": "sonnet"
+    "model": "opus"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
     "claude": "sonnet"
   },
   "savedProviderEffort": {
-    "claude": "xhigh"
+    "claude": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
@@ -196,7 +196,7 @@
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
-  "sessionAutoArchiveAfter": "off",
+  "sessionAutoArchiveAfter": "7d",
   "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
