@@ -2,7 +2,7 @@
   "userName": "Key",
   "permissionMode": "yolo",
   "model": "sonnet",
-  "effortLevel": "high",
+  "effortLevel": "xhigh",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "fr",
@@ -174,7 +174,7 @@
     "claude": "sonnet"
   },
   "savedProviderEffort": {
-    "claude": "high"
+    "claude": "xhigh"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
@@ -196,7 +196,7 @@
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
-  "sessionAutoArchiveAfter": "7d",
+  "sessionAutoArchiveAfter": "off",
   "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
