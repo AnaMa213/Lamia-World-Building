@@ -3,9 +3,9 @@ binder-type: chapter
 binder-order: 10
 binder-status: draft
 word-count-goal: 3000
-word-count: 3183
+word-count: 3150
 created: 2026-08-22
-modified: 2026-12-20
+modified: 2026-12-21
 tags:
   - writing-studio
 revision: ia-a-valider
@@ -38,21 +38,23 @@ Pendant un instant, Eryan sentit ses traits se relâcher, avant que ses bras ne 
 
 « Accroche-toi, Sael... lui murmura-t-il. »
 
-Il aurait voulu s'asseoir, poser l'enfant. Mais il leva les yeux vers la cime des arbres. Les bruits rassurants de la forêt étaient revenus, mais ils n'étaient pas encore en sécurité. Entre les feuilles, le jour se levait à peine. Les rayons obliques allongeaient les troncs et les fougères en ombres démesurées sur la terre humide.
+Il le déposa au pied du hêtre, tira un torchon de sa besace et l'imbiba d'eau du ruisseau. Ses mains tremblaient. Dès qu'il toucha la plaie, le linge noircit. Il retira ce qu'il put, mais le noir regagna aussitôt le terrain perdu. Derrière lui, plus personne ne parlait. Eryan chercha Thaelian des yeux. Le vieil elfe regarda la plaie et lui lança une de ces grimaces qui n'annoncent rien de bon.
 
-Eryan réajusta son fils contre sa poitrine.
+Eryan leva les yeux un instant vers la cime des arbres. Les bruits rassurants de la forêt étaient revenus, mais ils n'étaient pas encore en sécurité. Entre les feuilles, le jour se levait à peine. Les rayons obliques allongeaient les troncs et les fougères en ombres démesurées sur la terre humide.
 
-« Nous allons continuer de marcher jusqu'à ce que l'on trouve un lieu pour se reposer. On pourra reprendre des forces et s'occuper des blessés. » Il marqua une pause, comme pour estimer si les autres avaient autant besoin de repos que son fils. Du coin de l'œil, Il vit Varell se redresser, mais fit mine de ne pas le remarquer. Il se tourna alors vers le vieux prêtre. « Thaelian, tu as pu récupérer la pierre au camp avant de fuir avec nous ? »
+Il se releva pour faire face au reste du groupe.
 
-Le vieil elfe s'avança et sortit de son aumônière une pierre d'un gris très clair aux sillons semblant avoir été creusés par le vent. 
+« Nous allons continuer de marcher jusqu'à ce que l'on trouve un lieu pour se reposer. On pourra reprendre des forces et s'occuper des blessés. » Il marqua une pause, comme pour estimer si les autres avaient autant besoin de repos que son fils. Du coin de l'œil, il vit Varell se redresser, mais fit mine de ne pas le remarquer. Il se tourna alors vers le vieux prêtre. « Thaelian, tu as pu récupérer la pierre au camp avant de fuir avec nous ? »
+
+Le vieil elfe s'avança et sortit de son aumônière une pierre d'un gris très clair aux sillons semblant avoir été creusés par le vent. Chargée, elle étouffait les pas et les murmures autour d'eux.
 
 « Je l'ai bien récupérée, et avec elle, un oisillon tombé du nid. » Avec un sourire las, il se pencha, laissant le groupe l'apercevoir. Une fillette était agrippée à ses épaules, les yeux rouges et gonflés. Elle renifla, essuya d'un geste maladroit le dessous de son nez contre l'épaule du vieillard, puis disparut de nouveau derrière lui.
 
 Eryan ne parvint pas à lui rendre son sourire. Il ne lança qu'un hochement de tête avant de se retourner vers le reste du groupe.
 
-« Très bien, on continue alors, jusqu'à trouver un abri pour quelques jours, et on fait le moins de bruit possible. » Il allait repartir lorsqu'une voix claqua derrière lui.
+« Très bien, on continue alors, jusqu'à trouver un abri pour quelques jours, et on fait le moins de bruit possible. » Il se penchait déjà vers son fils lorsqu'une voix claqua derrière lui.
 
-« Quelques jours ? » Varell, qui devait bien faire une tête de plus qu'Eryan, fit un pas vers lui. « On a pas le temps de se reposer quelques jours ! On doit trouver les nomades de l'ouest au plus vite si on veut pas finir comme les autres. »
+« Quelques jours ? » Varell, accentuant sa différence de taille avec Eryan en bombant le torse, fit un pas vers lui. « On a pas le temps de se reposer quelques jours ! On doit trouver les nomades de l'ouest au plus vite si on veut pas finir comme les autres. »
 
 Eryan leva la tête. Chassés par l'éclat de voix, des oiseaux s'envolèrent des branches, laissant la forêt aussi muette que pendant leur fuite.
 
@@ -64,17 +66,17 @@ Eryan tiqua. Son regard trouva Thaelian. Le vieux prêtre l'observait en silence
 
 « Écoutez. Oui, aujourd'hui, c'est mon fils qui a besoin de soins. Mais si c'était ta femme, ou toi, Varell, mon jugement serait le même. » Eryan soutint le regard de Varell. « Je vous mènerai aux nomades. Je l'ai promis. »
 
-Il vit sa mâchoire se contracter. Pendant quelques secondes, Eryan crut qu'il allait recommencer. Mais l'elfe regarda sa femme et se tut.
+Il vit sa mâchoire se contracter. Pendant quelques secondes, Eryan crut qu'il allait recommencer. Mais Varell regarda sa femme et se tut.
 
-Autour d'eux, personne ne bougeait. Et personne ne protesta lorsque Eryan reprit la marche. Le groupe se remit simplement en mouvement derrière lui. Varell ne resta pas longtemps derrière. Il accéléra le pas, dépassa Eryan sans un regard et prit la tête, plusieurs mètres devant.
+Autour d'eux, personne ne bougeait. Eryan se baissa et souleva Sael. Le groupe se remit simplement en mouvement derrière lui. Varell ne resta pas longtemps derrière. Il accéléra le pas, dépassa Eryan sans un regard et prit la tête, plusieurs mètres devant.
 
-Sans les enfants, ils n'étaient plus qu'une demi-douzaine. Depuis le Grand Déferlement, survivre seul relevait presque de la condamnation. On voyageait ensemble, et on voyageait léger. Nourriture, eau, outils, armes, quelques couvertures : tout ce qui comptait vraiment tenait dans le sac que Varell portait sur son dos.
+Sans les enfants, ils n'étaient plus qu'une demi-douzaine. Nourriture, eau, outils, armes, quelques couvertures : tout ce qui comptait vraiment tenait dans le sac que Varell emportait sur son dos. Eryan allongea le pas.
 
-Il avait toujours détonné parmi les autres elfes. Une tête plus large, des épaules presque humaines, des bras bâtis pour soulever davantage que pour manier avec grâce. 
+Ils marchèrent ainsi toute la journée. Une fois, Thaelian vint à leur hauteur, regarda la tache qui s'élargissait sur le flanc de Sael, puis reprit sa place sans un mot. Peu à peu, le jour s'effaça derrière les arbres. Eryan continuait de suivre le ruisseau. Il n'avait plus vraiment la force de chercher mieux. Le bruit de l'eau lui suffisait comme direction.
 
-Ils marchèrent ainsi toute la journée. Peu à peu, le jour s'effaça derrière les arbres. Entre les cimes, le ciel se teinta de rose et d'orange, et une brume légère commença à glisser entre les troncs de bouleaux et de chênes. Eryan continuait de suivre le ruisseau. Il n'avait plus vraiment la force de chercher mieux. Le bruit de l'eau lui suffisait comme direction.
+Il avait ralenti pour chercher un abri. L'obscurité lui rendait la tâche difficile mais ses yeux s'étaient adaptés à la luminosité nocturne de la forêt. 
 
-Eryan avait ralenti pour analyser l'endroit. L'obscurité lui rendait la tâche difficile mais ses yeux s'étaient adaptés à la luminosité nocturne de la forêt. Derrière lui, Isealth, la femme de Varell, risqua de trébucher, sans doute à cause de la fatigue et de la faim. Elle se rattrapa de justesse sans que personne ne dise rien. Tous attendaient la même chose : que quelqu'un tombe enfin et donne aux autres une raison de s'arrêter.
+Derrière lui, Isealth, la femme de Varell, manqua de trébucher, sans doute à cause de la fatigue et de la faim. Elle se rattrapa de justesse sans que personne ne dise rien. Eryan savait que tous attendaient la même chose : que quelqu'un tombe enfin et donne aux autres une raison de s'arrêter.
 
 Eryan finit par lever les yeux. Une grotte s'ouvrait dans la roche à deux pas du ruisseau ; un courant d'air froid lui caressa la pointe des oreilles. L'ouverture restait assez discrète depuis la forêt, remplie par l'obscurité. Il s'arrêta. Derrière lui, les pas cessèrent aussitôt.
 
@@ -82,21 +84,21 @@ Devant, Varell fit encore quelques pas, puis se retourna. Eryan lui désigna la 
 
 Elle ferait l'affaire pour quelques jours. Ce qui les avait traqués pouvait encore les retrouver ici, mais il ne pouvait pas continuer, pas dans cet état. C'était le meilleur abri qu'il eût pu trouver.
 
-Eryan fut le premier à entrer, son fils serré contre lui. Le passage courbait légèrement avant de s'ouvrir sur une salle bien plus grande qu'il ne l'avait deviné depuis l'extérieur. Le sol de dalle était large et froid. Il leva les yeux : une faille étroite traversait le plafond, laissant entrer un rai de ciel obscur. L'air y circulait. La fumée d'un feu passerait par là.
+Eryan fut le premier à entrer, son fils serré contre lui. Le passage s'ouvrait sur une salle bien plus grande qu'il ne l'avait deviné depuis l'extérieur. Le sol de dalle était large et froid. Il leva les yeux : une faille étroite traversait le plafond, laissant entrer un rai de ciel obscur. L'air y circulait. La fumée d'un feu passerait par là.
 
-Il se retourna. Depuis le milieu de la salle, l'ouverture de la grotte se découpait nettement sur la forêt. Malgré la brume, on voyait loin entre les arbres. Quiconque s'approcherait serait visible bien avant d'arriver.
+Il se retourna. Depuis le milieu de la salle, l'ouverture de la grotte se découpait nettement sur la forêt. Quiconque s'approcherait serait visible bien avant d'arriver.
 
 Au fond, la salle se resserrait progressivement et disparaissait dans l'obscurité.
 
 Eryan déposa son fils, Sael, sur une des dalles les plus lisses que la caverne offrait. Il arrangea sa position d'une main, jusqu'à ce que la tête repose sans tension sur la pierre froide. Puis il le regarda.
 
-Il aurait voulu rester à son chevet toute la nuit, le rassurer, ou peut-être se rassurer lui-même. Mais avant cela, il devait s'assurer que rien n'habitait cette grotte.
+Il aurait voulu rester à son chevet toute la nuit, le rassurer, ou peut-être se rassurer lui-même.
 
 Il releva la tête dans un long soupir et chercha Varell du regard. Il n'eut pas besoin de lui demander quoi que ce soit. Dès que leurs yeux se croisèrent, Varell laissa tomber son sac d'un geste brusque et entreprit, en silence, d'allumer un feu et de monter le camp.
 
 Eryan se dirigea alors vers Thaer et Lidea. Lidea s'était glissée contre la paroi, les genoux ramenés contre elle, tandis que Thaer était accroupi à côté, une main dans son dos. Eryan s'arrêta à quelques pas, ne sachant quelle tâche leur confier dans leur état.
 
-« Tu n'espères tout de même pas les mettre au travail maintenant, mon cher Eryan ? » La voix de Thaelian surgit de derrière son épaule et le fit presque sursauter. Le vieil elfe faisait tourner la pierre grise entre ses doigts. Il baissa la voix. « Si tu avais perdu ton Sael ce matin, tu serais d'attaque pour monter un camp, toi ? Laisse-leur du temps. »
+« Tu n'espères tout de même pas les mettre au travail maintenant, mon cher Eryan ? » La voix de Thaelian surgit de derrière son épaule et le fit presque sursauter. Le vieil elfe faisait tourner la pierre grise entre ses doigts. Il baissa la voix. « Je ne peux pas croire que tu aies oublié la douleur du deuil, toi plus que n'importe qui... Laisse-leur du temps. »
 
 Eryan prit un moment avant de répondre. Son regard resta sur Lidea.  
 
@@ -126,17 +128,17 @@ Cet endroit avait son lot d'étrangetés, mais c'était le mieux qu'il puisse tr
 
 Un bruit venant du bassin lui fit lever sa torche. Il aurait juré que quelque chose s'était déplacé dans l'eau. Au même moment, une douleur naquit derrière ses yeux, une pression sourde qui s'installa sans se presser. Il secoua la tête. Un poisson, sans doute, ou quelque bestiole attirée par la lumière — rien d'étonnant dans un bassin pareil. Pour le reste, il n'avait pas dormi depuis plus d'une journée, et il savait ce qu'un esprit épuisé pouvait inventer.
 
-Quand il revint vers l'entrée, Varell s'occupait d'entretenir le feu pendant que sa femme se tenait assise derrière lui, le regard vide posé sur les flammes. Plus loin, les paranges s'étaient blottis l'un contre l'autre — Thaer murmurait des mots qui ne pouvaient consoler Lidea.
+Quand il revint vers l'entrée, Varell s'occupait d'entretenir le feu pendant que sa femme se tenait assise derrière lui, le regard vide posé sur les flammes. Plus loin, Thaer et Lidea s'étaient blottis l'un contre l'autre. Thaer répétait tout bas le prénom de leur fille. Eryan détourna les yeux.
 
 En traversant le campement, il chercha son fils du regard. Le vieil elfe était penché sur lui, examinant sa blessure. Eryan se dirigea vers eux, manquant de trébucher sur une pierre — la fatigue lui faisait tourner la tête.
 
 Arrivé au chevet de Sael, il se plaça sans bruit à côté du vieillard.
 
-« J'ai trouvé des champignons commestibles. Si tu as besoin de quelque chose d'autre pour l'aider, j'irai le chercher, murmura-t-il, le regard plongé sur le visage pâle et moite de l'enfant. Comment va-t-il ? »
+« J'ai trouvé de quoi manger. Si tu as besoin de quelque chose d'autre pour l'aider, j'irai le chercher, murmura-t-il, le regard plongé sur le visage pâle et moite de l'enfant. Comment va-t-il ? »
 
 Thaelian resta silencieux, puis soupira.
 
-« Je peux soigner le petit. Refermer une plaie, mes vieilles mains savent encore le faire. Mais… ce qui l'a attaqué l'a marqué. Et nous avons couru toute la journée sans même pouvoir la nettoyer. » Il désigna d'un geste la substance visqueuse et noirâtre qui suintait du flanc de l'enfant. « Ça ne vient ni d'une lame ni d'une griffe ordinaire. Ça vient d'une de ces… monstruosités. De ce qu'elles portent en elles. »
+« Je peux soigner le petit. Refermer une plaie, mes vieilles mains savent encore le faire. Mais… ce qui l'a attaqué l'a marqué. Tu as nettoyé cette plaie ce matin, et regarde. » Il désigna d'un geste la substance visqueuse et noirâtre qui suintait du flanc de l'enfant. « Ça ne vient ni d'une lame ni d'une griffe ordinaire. Ça vient d'une de ces… monstruosités. De ce qu'elles portent en elles. »
 
 Eryan garda le silence. Il connaissait assez Thaelian pour savoir qu'il n'avait pas fini. Thaelian suivit du regard le bord de la plaie, sans y toucher.
 
@@ -150,27 +152,27 @@ Il se tut un instant, les mains maintenant posées sur la poitrine de l'enfant.
 
 « Je ne vais pas te mentir, Eryan. Le Fil a ses limites, et je ne parle même pas des miennes. » Il marqua un temps. « Mais je ferai tout ce qui est possible pour sauver ton fils. »
 
-Même sa pique contre lui-même était sortie sans un sourire. Cela rendait son verdict plus grave encore.
+Même sa pique contre lui-même était sortie sans un sourire.
 
 Eryan garda les yeux sur son fils, la mâchoire serrée. Sa main, posée sur le bras qui convulsait faiblement, se referma d'un coup, trop fort — il s'en rendit compte à la crispation du petit poignet et desserra aussitôt, presque honteux.
 
 « Il me faudra deux ou trois jours pour finir de repousser le mal qui est en lui, reprit Thaelian. Peut-être plus. Ça prendra du temps, et de l'énergie que je n'ai pas en réserve. 
 
-— Merci, Thaelian, dit Eryan enfin. Stabilise-le comme tu peux, puis va te reposer. Tu l'as amplement mérité. On en parlera aux autres demain. »
+— Merci, Thaelian, dit enfin Eryan. »
 
 Le vieillard se força à sourire et commença à travailler. Il ferma les yeux et psalmodia à voix basse dans une langue qu'Eryan ne connaissait que trop peu. Les sons qui en sortaient semblaient venir d'ailleurs. Eryan avait toujours trouvé quelque chose d'insondable dans le Fil. Les susurrements se mirent à prendre forme en de minuscules particules d'un rose pâle, progressant en silence vers la plaie de l'enfant.
 
 Eryan caressa une dernière fois la main de son garçon et se releva en soufflant.
 
-Il gagna en silence un rocher non loin du feu, et s'y laissa tomber plus qu'il ne s'assit. Sa vision se troubla un instant. Il avait tenu des heures, un enfant dans les bras — la peur avait tiré de lui plus qu'il n'en possédait.
+Il gagna un rocher non loin du feu, et s'y laissa tomber plus qu'il ne s'assit. Sa vision se troubla un instant. Il avait tenu des heures, un enfant dans les bras — la peur avait tiré de lui plus qu'il n'en possédait.
 
-Le reste du groupe n'avait pas dit un mot depuis qu'il s'était relevé du chevet de Sael. Ce fut seulement là, assis, qu'il croisa le regard de Varell. Ni l'un ni l'autre ne semblait vouloir céder — comme ces défis muets que se lancent des gamins pour savoir qui pliera en premier.
+Le reste du groupe n'avait pas dit un mot depuis qu'il s'était relevé du chevet de Sael. De l'autre côté du feu, Varell avait encore la tête tournée vers Thaelian et l'enfant. Quand il s'aperçut qu'Eryan l'observait, il ne détourna pas les yeux. Ni l'un ni l'autre ne semblait vouloir céder — comme ces défis muets que se lancent des gamins pour savoir qui pliera en premier.
 
 Il finit par leur indiquer qu'il prendrait la première veille. Le reste attendrait demain.
 
 Dehors, rien ne bougeait. Il n'y avait pas de sons déplacés dans cette forêt — seulement le bruit des insectes et du ruisseau, continu et indifférent.
 
-Espérant se remettre les idées en place, il sortit la gourde qu'il avait remplie de l'eau du bassin. Il en prit une petite gorgée. Il n'avait pas bu depuis plusieurs heures. L'eau lui sembla d'abord fraîche. Puis un goût qu'il ne reconnut pas, mêlé d'une amertume intense, lui arracha un crachat. Il resta un instant à fixer la gourde. Était-ce dangereux ? Sael en avait-il bu ? Non, il avait été le seul à descendre. Et puis, certaines sources pouvait avoir un goût particulièrement répugnant, à force de traverser la roche. Le fer, peut-être. Dans le doute, plus personne n'y boirait.
+Espérant se remettre les idées en place, il sortit la gourde qu'il avait remplie de l'eau du bassin. Il en prit une petite gorgée. Il n'avait pas bu depuis plusieurs heures. L'eau lui sembla d'abord fraîche. Puis un goût qu'il ne reconnut pas, mêlé d'une amertume intense, lui arracha un crachat. Il resta un instant à fixer la gourde. Était-ce dangereux ? Sael en avait-il bu ? Non, il avait été le seul à descendre. Et puis, certaines sources pouvaient avoir un goût particulièrement répugnant, à force de traverser la roche. Le fer, peut-être. Dans le doute, plus personne n'y boirait.
 
 Il cracha une dernière fois et s'essuya la bouche, avant de tourner la tête vers sa droite.
 
@@ -178,7 +180,7 @@ La petite fille, que Thaelian avait portée sur son dos pendant leur échappée,
 
 « C'est pour moi ? lui souffla Eryan. Tu ne veux pas te reposer ? »
 
-Ses yeux, d'un vert intense, n'avaient plus l'éclat qu'ils auraient dû avoir à son âge.
+Ses yeux, d'un vert intense, n'avaient pas l'éclat qu'ils auraient dû avoir à son âge.
 
 Elle ne répondit pas. Elle se contentait de le regarder, les paumes offertes, l'eau s'échappant lentement sur le sol à ses pieds. Eryan inclina légèrement le buste et glissa ses mains sous les siennes pour en recueillir le peu qui restait. Il porta ses paumes à sa bouche. L'eau était fraîche et sans aucune amertume. Il se redressa.
 
@@ -188,7 +190,7 @@ Elle hocha la tête et s'assit à côté de lui. Elle ne dit pas un mot.
 
 Le crépitement du feu résonnait contre les parois de la grotte. Eryan avait sorti son couteau et taillé une branche pour rester éveillé, avant de l'ajouter sur les braises. La petite fille avait fini par laisser tomber sa tête contre sa jambe.
 
-Il baissa les yeux — elle dormait, presque paisiblement, quelques mèches couleur ambre tombées sur son visage.
+Il baissa les yeux — elle dormait, presque paisiblement, quelques mèches argentées tombées sur son visage.
 
 Son regard parcourut la grotte. Thaelian s'était assoupi adossé à la paroi, le menton sur la poitrine. Varell et Isealth dormaient de l'autre côté du feu. Thaer et Lidea aussi. Puis il trouva son fils du regard. De là où il était assis, il distinguait à peine son visage — seulement la ligne de sa poitrine, qui se soulevait et s'abaissait. Plus régulièrement qu'avant. Il sentit le poids de la tête de la fillette contre sa jambe.
 
